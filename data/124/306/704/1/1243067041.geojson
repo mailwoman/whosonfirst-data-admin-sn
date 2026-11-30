@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.12,13.64667,-14.08,13.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394227053155: \"035c21a7-6588-45c7-8098-abe9f53e5e28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254125
+        "gn:id":2254125,
+        "ovtr:id":"035c21a7-6588-45c7-8098-abe9f53e5e28"
     },
     "wof:country":"SN",
     "wof:geomhash":"91e1ec01c99dfd504fa7211b58453b37",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243067041,
-    "wof:lastmodified":1566648852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barokounda",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.70333,14.34667,-14.66333,14.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270115493880: \"f8b9ab62-2bc5-47c0-a9af-56bd1e3511cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246548
+        "gn:id":2246548,
+        "ovtr:id":"f8b9ab62-2bc5-47c0-a9af-56bd1e3511cc"
     },
     "wof:country":"SN",
     "wof:geomhash":"b6c5bdf53c7002fccaa2afae8b7b059e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343331307,
-    "wof:lastmodified":1566648144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ribo Escale",
     "wof:parent_id":421166855,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-13.32,13.69667,-13.28,13.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922718481058: \"4e57fed8-78c5-43c0-8c09-ec19cb1d566e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248892
+        "gn:id":2248892,
+        "ovtr:id":"4e57fed8-78c5-43c0-8c09-ec19cb1d566e"
     },
     "wof:country":"SN",
     "wof:geomhash":"e1c194b7c214ec2c3ba80d6990f99035",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310128487,
-    "wof:lastmodified":1566648643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mamadou Koupa",
     "wof:parent_id":1108691485,
     "wof:placetype":"locality",

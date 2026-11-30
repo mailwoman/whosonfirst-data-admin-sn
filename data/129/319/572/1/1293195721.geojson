@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.88667,13.79667,-15.84667,13.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512764619977: \"d432e115-7db4-49bf-8e13-db41b4eefc46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249764
+        "gn:id":2249764,
+        "ovtr:id":"d432e115-7db4-49bf-8e13-db41b4eefc46"
     },
     "wof:country":"SN",
     "wof:geomhash":"8980c7d3bc86bd7d1235e40b2700bdb8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293195721,
-    "wof:lastmodified":1566648300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolma Diordior",
     "wof:parent_id":1108691475,
     "wof:placetype":"locality",

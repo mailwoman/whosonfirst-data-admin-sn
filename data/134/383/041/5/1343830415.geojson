@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.92,13.86333,-14.88,13.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144071908823: \"f5c55d13-590e-4186-b198-efe7dd2e941c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248423
+        "gn:id":2248423,
+        "ovtr:id":"f5c55d13-590e-4186-b198-efe7dd2e941c"
     },
     "wof:country":"SN",
     "wof:geomhash":"d778e09909d397a38d2bfaa284b0a84a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343830415,
-    "wof:lastmodified":1566648097,
+    "wof:lastmodified":1796066469,
     "wof:name":"Medina Sali",
     "wof:parent_id":421166855,
     "wof:placetype":"locality",

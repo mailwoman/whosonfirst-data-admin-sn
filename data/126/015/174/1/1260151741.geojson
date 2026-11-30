@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.71318,15.98793,-13.67318,16.02793",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319893031299: \"eb160a08-b26e-4fd3-8d04-1f1ad7cf0766\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251541
+        "gn:id":2251541,
+        "ovtr:id":"eb160a08-b26e-4fd3-8d04-1f1ad7cf0766"
     },
     "wof:country":"SN",
     "wof:geomhash":"9808a08561833fc8bf8aea19d4e6ca8d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260151741,
-    "wof:lastmodified":1566648591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agnam Goli",
     "wof:parent_id":890424907,
     "wof:placetype":"locality",

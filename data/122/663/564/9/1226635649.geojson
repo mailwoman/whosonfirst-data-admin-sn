@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.38667,14.41333,-16.34667,14.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895805968096: \"1b2d48be-00af-4eb5-a781-fa113d5fc649\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249378
+        "gn:id":2249378,
+        "ovtr:id":"1b2d48be-00af-4eb5-a781-fa113d5fc649"
     },
     "wof:country":"SN",
     "wof:geomhash":"5598f1610c1ff0eb04228b7f63e998b2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226635649,
-    "wof:lastmodified":1566649172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Languene",
     "wof:parent_id":421187935,
     "wof:placetype":"locality",

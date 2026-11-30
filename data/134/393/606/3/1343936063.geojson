@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.77,13.36333,-14.73,13.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962732319070: \"c78fcd3f-0fb5-4435-8fc4-6918f691299a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248313
+        "gn:id":2248313,
+        "ovtr:id":"c78fcd3f-0fb5-4435-8fc4-6918f691299a"
     },
     "wof:country":"SN",
     "wof:geomhash":"f3c300f03c3edd0f0a015a28501f6b83",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343936063,
-    "wof:lastmodified":1566648135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Missira Boyene",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

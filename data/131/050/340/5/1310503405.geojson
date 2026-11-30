@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.55333,14.74667,-16.51333,14.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308345430794: \"8c674429-355d-4aa9-b79a-8c303f1990dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252365
+        "gn:id":2252365,
+        "ovtr:id":"8c674429-355d-4aa9-b79a-8c303f1990dc"
     },
     "wof:country":"SN",
     "wof:geomhash":"59a8288626ccabdbeff5e30d9ab61bd6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310503405,
-    "wof:lastmodified":1566648715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dioudiouf",
     "wof:parent_id":1108691495,
     "wof:placetype":"locality",

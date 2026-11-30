@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.60333,14.01333,-15.56333,14.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897598278814: \"d4ac4a07-57a3-4859-9e89-dc6fbaecb30c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2253949
+        "gn:id":2253949,
+        "ovtr:id":"d4ac4a07-57a3-4859-9e89-dc6fbaecb30c"
     },
     "wof:country":"SN",
     "wof:geomhash":"4f3b9dce791d335283b5565b4c09ac95",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276842665,
-    "wof:lastmodified":1566648389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bene Mamour",
     "wof:parent_id":1108691481,
     "wof:placetype":"locality",

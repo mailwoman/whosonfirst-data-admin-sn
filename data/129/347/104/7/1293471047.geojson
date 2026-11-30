@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.63667,13.31333,-14.59667,13.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146470844854: \"ccff52b8-5c9e-4db0-bd45-b08c54dc1fda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254766
+        "gn:id":2254766,
+        "ovtr:id":"ccff52b8-5c9e-4db0-bd45-b08c54dc1fda"
     },
     "wof:country":"SN",
     "wof:geomhash":"79ac2f24d9528f5ce26bcaaf170432e7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293471047,
-    "wof:lastmodified":1566648234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abekouta",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

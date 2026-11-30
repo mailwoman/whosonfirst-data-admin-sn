@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.93667,14.61333,-16.89667,14.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593981258891: \"c82344dc-af02-4500-9fa6-66aa490e794b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246645
+        "gn:id":2246645,
+        "ovtr:id":"c82344dc-af02-4500-9fa6-66aa490e794b"
     },
     "wof:country":"SN",
     "wof:geomhash":"3e4f18ba08e2432bf7dd926398b7b5eb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260204637,
-    "wof:lastmodified":1566648615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polam Rok",
     "wof:parent_id":421203459,
     "wof:placetype":"locality",

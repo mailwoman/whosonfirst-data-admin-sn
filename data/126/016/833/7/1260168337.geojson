@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.11,12.64639,-16.07,12.68639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035610392084: \"5d97b967-9207-4136-9dc6-6bdae371f364\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249659
+        "gn:id":2249659,
+        "ovtr:id":"5d97b967-9207-4136-9dc6-6bdae371f364"
     },
     "wof:country":"SN",
     "wof:geomhash":"f48f1219c56c58a2bbcfd4147a719fcd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260168337,
-    "wof:lastmodified":1566648619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koubanao",
     "wof:parent_id":421203235,
     "wof:placetype":"locality",

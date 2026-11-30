@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.77,14.01333,-14.73,14.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036106925699: \"5461a33e-8a08-4660-be96-1fefa09fc07d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250097
+        "gn:id":2250097,
+        "ovtr:id":"5461a33e-8a08-4660-be96-1fefa09fc07d"
     },
     "wof:country":"SN",
     "wof:geomhash":"fef24d2595bd7b2965ec2baeddce8ec2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193000457,
-    "wof:lastmodified":1566648555,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Ngaye",
     "wof:parent_id":421166855,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.35333,13.56333,-14.31333,13.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177746002206: \"cab11c2b-9a76-41b2-8dbb-e86aa2aa65c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246368
+        "gn:id":2246368,
+        "ovtr:id":"cab11c2b-9a76-41b2-8dbb-e86aa2aa65c9"
     },
     "wof:country":"SN",
     "wof:geomhash":"d129a9acdc10c0739f828caf5bfc96ed",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293521165,
-    "wof:lastmodified":1566648211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sambangaye",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.05333,12.69667,-15.01333,12.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069996238083: \"f559d7f0-aefd-4593-92a0-cc3fd9c26750\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246064
+        "gn:id":2246064,
+        "ovtr:id":"f559d7f0-aefd-4593-92a0-cc3fd9c26750"
     },
     "wof:country":"SN",
     "wof:geomhash":"586b82c170a9c1099b0acbbf6e675a70",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310193367,
-    "wof:lastmodified":1566648706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Dimba Sounkarou",
     "wof:parent_id":1108691461,
     "wof:placetype":"locality",

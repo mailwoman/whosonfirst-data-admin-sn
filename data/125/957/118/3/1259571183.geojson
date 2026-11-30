@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.82,13.33,-14.78,13.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293975695022: \"1fc68ace-f0bf-43ba-b7fb-bdc7407a59c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245943
+        "gn:id":2245943,
+        "ovtr:id":"1fc68ace-f0bf-43ba-b7fb-bdc7407a59c3"
     },
     "wof:country":"SN",
     "wof:geomhash":"41b8cfaa5b86f2a54c13e39a7fb0f968",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259571183,
-    "wof:lastmodified":1566649024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Mamadou Si",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

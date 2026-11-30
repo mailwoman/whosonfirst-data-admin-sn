@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.48667,13.28,-15.44667,13.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8055923446152: \"680792d0-58a1-4573-8663-1ac596e77946\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254557
+        "gn:id":2254557,
+        "ovtr:id":"680792d0-58a1-4573-8663-1ac596e77946"
     },
     "wof:country":"SN",
     "wof:geomhash":"05d056190f211f437879aa9095dde262",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242939413,
-    "wof:lastmodified":1566648882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badiandoum",
     "wof:parent_id":1108691465,
     "wof:placetype":"locality",

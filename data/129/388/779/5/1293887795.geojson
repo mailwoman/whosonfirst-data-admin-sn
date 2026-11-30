@@ -26,6 +26,12 @@
     "lbl:bbox":"-17.29361,14.76421,-17.25361,14.80421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8292058357320: \"4054d26b-1818-4bff-b86e-0830c4adf228\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247298
+        "gn:id":2247298,
+        "ovtr:id":"4054d26b-1818-4bff-b86e-0830c4adf228"
     },
     "wof:country":"SN",
     "wof:geomhash":"baac9d774f63a87703ef8ce5384f7de6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293887795,
-    "wof:lastmodified":1566648312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niakoul Rab",
     "wof:parent_id":421187963,
     "wof:placetype":"locality",

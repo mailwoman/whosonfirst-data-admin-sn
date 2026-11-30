@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.9915,15.9309,-15.9515,15.9709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860139608757: \"b6f021bb-3cab-47b6-bc1e-17f15b0683ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250079
+        "gn:id":2250079,
+        "ovtr:id":"b6f021bb-3cab-47b6-bc1e-17f15b0683ed"
     },
     "wof:country":"SN",
     "wof:geomhash":"a7f9f989c6235490b0414937c9018de5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326916803,
-    "wof:lastmodified":1566648022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Ousmane Gaye",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

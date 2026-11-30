@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.90467,14.59759,-12.86467,14.63759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246048290743: \"d456775f-225d-42fc-8f06-da3b6bf54933\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2253722
+        "gn:id":2253722,
+        "ovtr:id":"d456775f-225d-42fc-8f06-da3b6bf54933"
     },
     "wof:country":"SN",
     "wof:geomhash":"08e281fb45dd4e03d1a36588a66f8e7b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326603151,
-    "wof:lastmodified":1566647953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boki Saboundou",
     "wof:parent_id":1108691501,
     "wof:placetype":"locality",

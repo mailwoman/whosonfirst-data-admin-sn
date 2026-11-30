@@ -27,6 +27,12 @@
     "lbl:bbox":"-14.43667,13.51333,-14.39667,13.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8835865063431: \"ef026149-01b9-44cf-9157-5be68cf1a2f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249538
+        "gn:id":2249538,
+        "ovtr:id":"ef026149-01b9-44cf-9157-5be68cf1a2f3"
     },
     "wof:country":"SN",
     "wof:geomhash":"712cd3939d193df992b7be0bd9dd6955",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360089683,
-    "wof:lastmodified":1566648747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kountiao Souare",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

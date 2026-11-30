@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.73667,13.16333,-15.69667,13.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667454001203: \"0b1fe8f4-0590-4a36-88b9-f3b2463b6dc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254517
+        "gn:id":2254517,
+        "ovtr:id":"0b1fe8f4-0590-4a36-88b9-f3b2463b6dc6"
     },
     "wof:country":"SN",
     "wof:geomhash":"19114f6ad8ba632e88027ccb639cd38f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326596187,
-    "wof:lastmodified":1566647957,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badoumba Mamadou",
     "wof:parent_id":1108691465,
     "wof:placetype":"locality",

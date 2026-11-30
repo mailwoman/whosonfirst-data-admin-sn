@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.87,14.34667,-15.83,14.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656989901138: \"c7c7929c-b638-4cbf-a6aa-69fc7f844420\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244136
+        "gn:id":2244136,
+        "ovtr:id":"c7c7929c-b638-4cbf-a6aa-69fc7f844420"
     },
     "wof:country":"SN",
     "wof:geomhash":"9581d4a17e173b12211a6b683793b21c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310294595,
-    "wof:lastmodified":1566648697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vendou Gniva",
     "wof:parent_id":1108691479,
     "wof:placetype":"locality",

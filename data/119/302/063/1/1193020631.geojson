@@ -27,6 +27,12 @@
     "lbl:bbox":"-14.05333,13.66333,-14.01333,13.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930552907468: \"d1aced83-5608-445b-a1f0-3ca55d9dd2ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248797
+        "gn:id":2248797,
+        "ovtr:id":"d1aced83-5608-445b-a1f0-3ca55d9dd2ec"
     },
     "wof:country":"SN",
     "wof:geomhash":"f0322d3a18a4fb6e277e2239090ce608",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193020631,
-    "wof:lastmodified":1566648574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marekounda",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

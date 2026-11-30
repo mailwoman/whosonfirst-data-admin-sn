@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.15333,12.64667,-16.11333,12.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408284593651: \"33ff4663-f1f2-4cc6-b69b-e5bf2534e245\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252371
+        "gn:id":2252371,
+        "ovtr:id":"33ff4663-f1f2-4cc6-b69b-e5bf2534e245"
     },
     "wof:country":"SN",
     "wof:geomhash":"6a736c8129fa472cb1ffbbe5f0e1e575",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343441203,
-    "wof:lastmodified":1566648177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dioubour",
     "wof:parent_id":421203235,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.17,13.86333,-16.13,13.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437098788364: \"73600cf0-25a7-4348-8cda-a8f47730ef59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244773
+        "gn:id":2244773,
+        "ovtr:id":"73600cf0-25a7-4348-8cda-a8f47730ef59"
     },
     "wof:country":"SN",
     "wof:geomhash":"087db673e53c5e2dd34bfbccb50f1dfe",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326924611,
-    "wof:lastmodified":1566647959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiako Djigane",
     "wof:parent_id":421181825,
     "wof:placetype":"locality",

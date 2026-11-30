@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.18667,13.03,-15.14667,13.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035656954029: \"eb54e486-dd75-4ce9-b743-9284123d114b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245809
+        "gn:id":2245809,
+        "ovtr:id":"eb54e486-dd75-4ce9-b743-9284123d114b"
     },
     "wof:country":"SN",
     "wof:geomhash":"308d9e33eaeb787a50673879c620fe43",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343836401,
-    "wof:lastmodified":1566648099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Seni",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

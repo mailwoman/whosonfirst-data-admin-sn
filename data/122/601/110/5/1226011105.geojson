@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.81972,12.78056,-15.77972,12.82056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8461309923257: \"127d2de7-7177-468d-8fcb-8caf3dd58281\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246227
+        "gn:id":2246227,
+        "ovtr:id":"127d2de7-7177-468d-8fcb-8caf3dd58281"
     },
     "wof:country":"SN",
     "wof:geomhash":"ea05b8a9bd42d06dc4bedfe761adaa70",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226011105,
-    "wof:lastmodified":1566649176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sansanba",
     "wof:parent_id":1108691459,
     "wof:placetype":"locality",

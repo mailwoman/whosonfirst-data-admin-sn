@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.60333,14.49667,-16.56333,14.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438546630541: \"b5f9139c-f962-4aec-804d-79d32ac06a34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249380
+        "gn:id":2249380,
+        "ovtr:id":"b5f9139c-f962-4aec-804d-79d32ac06a34"
     },
     "wof:country":"SN",
     "wof:geomhash":"7ba0eba55d7fcb1b8fc68435b3cc910a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226536729,
-    "wof:lastmodified":1566649184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Langomak",
     "wof:parent_id":421185475,
     "wof:placetype":"locality",

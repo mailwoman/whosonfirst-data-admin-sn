@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.93667,14.33,-15.89667,14.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570138508740: \"d5d0290d-90b3-451c-8b38-7abf67805ab1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244846
+        "gn:id":2244846,
+        "ovtr:id":"d5d0290d-90b3-451c-8b38-7abf67805ab1"
     },
     "wof:country":"SN",
     "wof:geomhash":"50bb01eac0ee6cc60481a78367c2795c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259572785,
-    "wof:lastmodified":1566649025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tene Fode",
     "wof:parent_id":1108691479,
     "wof:placetype":"locality",

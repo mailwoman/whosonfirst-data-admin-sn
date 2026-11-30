@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.60333,13.83,-15.56333,13.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792244462887: \"81798da7-34f1-44db-a1dd-389125d98966\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250390
+        "gn:id":2250390,
+        "ovtr:id":"81798da7-34f1-44db-a1dd-389125d98966"
     },
     "wof:country":"SN",
     "wof:geomhash":"8bc47127d0cc3e69082c9513ffc760a8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226514823,
-    "wof:lastmodified":1566649106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Djibi",
     "wof:parent_id":1108691477,
     "wof:placetype":"locality",

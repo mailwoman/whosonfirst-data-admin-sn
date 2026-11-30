@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.18667,14.18,-16.14667,14.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160621790660: \"9a0ca164-f745-4b78-9c63-52769c3db897\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245608
+        "gn:id":2245608,
+        "ovtr:id":"9a0ca164-f745-4b78-9c63-52769c3db897"
     },
     "wof:country":"SN",
     "wof:geomhash":"6c9972ee2b548e099b1e078fbe164e0c",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209303427,
-    "wof:lastmodified":1566648452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sibassar",
     "wof:parent_id":85632365,
     "wof:placetype":"locality",

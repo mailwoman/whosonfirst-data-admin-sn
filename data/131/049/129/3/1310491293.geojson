@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.55333,14.41333,-16.51333,14.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589389712166: \"39059203-80af-4e84-8fe1-10438527d68c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248565
+        "gn:id":2248565,
+        "ovtr:id":"39059203-80af-4e84-8fe1-10438527d68c"
     },
     "wof:country":"SN",
     "wof:geomhash":"4b5e39a7751b0bce7115971c670ff6fb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310491293,
-    "wof:lastmodified":1566648655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mbetit Gouye",
     "wof:parent_id":421187935,
     "wof:placetype":"locality",

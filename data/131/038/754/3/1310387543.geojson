@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.77,13.96333,-15.73,14.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266361016691: \"cc2384a1-69d4-48c7-a526-d384a7d10b3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252516
+        "gn:id":2252516,
+        "ovtr:id":"cc2384a1-69d4-48c7-a526-d384a7d10b3c"
     },
     "wof:country":"SN",
     "wof:geomhash":"5122e49900763eeff6e3dc912a10df00",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310387543,
-    "wof:lastmodified":1566648660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dimbere",
     "wof:parent_id":1108691477,
     "wof:placetype":"locality",

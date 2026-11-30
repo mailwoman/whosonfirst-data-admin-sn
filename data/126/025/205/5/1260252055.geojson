@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.67,14.03,-15.63,14.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8993062423342: \"070bf8ed-43f7-4722-8176-0cf0bf17a7ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247255
+        "gn:id":2247255,
+        "ovtr:id":"070bf8ed-43f7-4722-8176-0cf0bf17a7ea"
     },
     "wof:country":"SN",
     "wof:geomhash":"c9f3f87bd330dded2918b92363937c71",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260252055,
-    "wof:lastmodified":1566648595,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nianguene",
     "wof:parent_id":1108691477,
     "wof:placetype":"locality",

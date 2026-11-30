@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.37,15.36333,-16.33,15.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736159355400: \"0c5ebffb-ccec-481b-a31d-be066ee97507\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247400
+        "gn:id":2247400,
+        "ovtr:id":"0c5ebffb-ccec-481b-a31d-be066ee97507"
     },
     "wof:country":"SN",
     "wof:geomhash":"2039b0e1f12abe8048c290a99b549f9f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344136259,
-    "wof:lastmodified":1566648078,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngoumbal",
     "wof:parent_id":1108691503,
     "wof:placetype":"locality",

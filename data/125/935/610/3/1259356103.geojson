@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.39289,15.54081,-13.35289,15.58081",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658473918965: \"4119fd20-8663-4969-9849-12472edea740\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244703
+        "gn:id":2244703,
+        "ovtr:id":"4119fd20-8663-4969-9849-12472edea740"
     },
     "wof:country":"SN",
     "wof:geomhash":"526b3535fe98bd9386692369c1a9ed75",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259356103,
-    "wof:lastmodified":1566649035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiankone Boguel",
     "wof:parent_id":890424907,
     "wof:placetype":"locality",

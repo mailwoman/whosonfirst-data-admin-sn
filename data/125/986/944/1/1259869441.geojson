@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.54222,13.68139,-16.50222,13.72139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8453685425907: \"d69415df-d9f1-43c6-9118-c03f7d28f0f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2593150
+        "gn:id":2593150,
+        "ovtr:id":"d69415df-d9f1-43c6-9118-c03f7d28f0f3"
     },
     "wof:country":"SN",
     "wof:geomhash":"f8c0292e763cb513a83be55536299b1e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259869441,
-    "wof:lastmodified":1566649060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ndangane Touti",
     "wof:parent_id":421187969,
     "wof:placetype":"locality",

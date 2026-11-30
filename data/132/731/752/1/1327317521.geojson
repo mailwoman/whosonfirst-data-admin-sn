@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.72,13.76333,-15.68,13.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8810907717460: \"7d2a5b3c-be1d-4625-9418-477039cc0742\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244289
+        "gn:id":2244289,
+        "ovtr:id":"7d2a5b3c-be1d-4625-9418-477039cc0742"
     },
     "wof:country":"SN",
     "wof:geomhash":"63e09eb42e9f1502ed62b53e57c7d570",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327317521,
-    "wof:lastmodified":1566647926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toubassaloum",
     "wof:parent_id":1108691475,
     "wof:placetype":"locality",

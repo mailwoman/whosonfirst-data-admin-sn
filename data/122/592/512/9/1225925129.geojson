@@ -27,6 +27,12 @@
     "lbl:bbox":"-14.53667,12.83,-14.49667,12.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785360212653: \"b7d1eef4-f226-45e8-89fc-289594f6be8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249600
+        "gn:id":2249600,
+        "ovtr:id":"b7d1eef4-f226-45e8-89fc-289594f6be8c"
     },
     "wof:country":"SN",
     "wof:geomhash":"392478062250b40b65be1a3532f293a5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225925129,
-    "wof:lastmodified":1566649068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koumamboure Maounde",
     "wof:parent_id":1108691461,
     "wof:placetype":"locality",

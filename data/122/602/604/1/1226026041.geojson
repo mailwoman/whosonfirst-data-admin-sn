@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.50333,12.98,-14.46333,13.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565712285319: \"b85100e5-f08a-4e3c-9aa3-84bbeba34a48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244859
+        "gn:id":2244859,
+        "ovtr:id":"b85100e5-f08a-4e3c-9aa3-84bbeba34a48"
     },
     "wof:country":"SN",
     "wof:geomhash":"c27822c290c838e2dc18c138813dac04",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226026041,
-    "wof:lastmodified":1566649101,
+    "wof:lastmodified":1796066469,
     "wof:name":"Temento Eli",
     "wof:parent_id":1108691461,
     "wof:placetype":"locality",

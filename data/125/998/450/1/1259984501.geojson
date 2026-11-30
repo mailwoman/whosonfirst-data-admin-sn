@@ -27,6 +27,12 @@
     "lbl:bbox":"-13.85333,14.08,-13.81333,14.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8453033532634: \"d52a2824-d9b4-490c-9119-21d1d59544df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245311
+        "gn:id":2245311,
+        "ovtr:id":"d52a2824-d9b4-490c-9119-21d1d59544df"
     },
     "wof:country":"SN",
     "wof:geomhash":"ccb9def0a8af18140814a751344cd6d7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259984501,
-    "wof:lastmodified":1566648971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sintiou Samba Toulou",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

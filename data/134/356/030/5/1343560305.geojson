@@ -27,6 +27,12 @@
     "lbl:bbox":"-14.28667,13.49667,-14.24667,13.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635918131097: \"f5b84ef2-9f3e-4d4e-ad74-21b1bd4f8584\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245398
+        "gn:id":2245398,
+        "ovtr:id":"f5b84ef2-9f3e-4d4e-ad74-21b1bd4f8584"
     },
     "wof:country":"SN",
     "wof:geomhash":"1469cb1674c57d20956bde39cf7b35e0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343560305,
-    "wof:lastmodified":1566648129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sintiou Diame",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

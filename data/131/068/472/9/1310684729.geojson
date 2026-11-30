@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.40222,16.18972,-16.36222,16.22972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340549278766: \"ac9d766e-239e-4d46-8f91-97556f539343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248972
+        "gn:id":2248972,
+        "ovtr:id":"ac9d766e-239e-4d46-8f91-97556f539343"
     },
     "wof:country":"SN",
     "wof:geomhash":"9b4e8eacf97a4474508e95c0b0f446ac",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1310684729,
-    "wof:lastmodified":1566648726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maka",
     "wof:parent_id":421187973,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.45333,13.73,-16.41333,13.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994954059888: \"59779ccc-5849-419a-bcc0-f86411839361\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245088
+        "gn:id":2245088,
+        "ovtr:id":"59779ccc-5849-419a-bcc0-f86411839361"
     },
     "wof:country":"SN",
     "wof:geomhash":"166066d1b9d6bfd45da370d70f61340c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327323347,
-    "wof:lastmodified":1566647995,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tabanding",
     "wof:parent_id":421187969,
     "wof:placetype":"locality",

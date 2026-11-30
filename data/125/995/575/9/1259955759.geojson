@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.93972,12.8575,-15.89972,12.8975",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231736064872: \"841edabe-464e-49f0-9f7c-0ab9131a5b98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249542
+        "gn:id":2249542,
+        "ovtr:id":"841edabe-464e-49f0-9f7c-0ab9131a5b98"
     },
     "wof:country":"SN",
     "wof:geomhash":"eef53f7614d765219208f339cbdf283f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259955759,
-    "wof:lastmodified":1566649028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kounounding Dioe",
     "wof:parent_id":1108691459,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.90333,14.86333,-16.86333,14.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451323343315: \"0191182a-828e-41eb-b038-5496145928b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247884
+        "gn:id":2247884,
+        "ovtr:id":"0191182a-828e-41eb-b038-5496145928b2"
     },
     "wof:country":"SN",
     "wof:geomhash":"230d91b7b6f5ad0a0c3ed9433e469087",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259675263,
-    "wof:lastmodified":1566649038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ndiarhate Ndiassane",
     "wof:parent_id":1108691499,
     "wof:placetype":"locality",

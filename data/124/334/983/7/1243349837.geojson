@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.92,14.98,-15.88,15.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313990486741: \"e1fe869b-4da9-486e-835c-ac907e0c33b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250628
+        "gn:id":2250628,
+        "ovtr:id":"e1fe869b-4da9-486e-835c-ac907e0c33b1"
     },
     "wof:country":"SN",
     "wof:geomhash":"59c48bef7d426e9e72efa6373ec28fa7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243349837,
-    "wof:lastmodified":1566648915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelel Peul",
     "wof:parent_id":1108691503,
     "wof:placetype":"locality",

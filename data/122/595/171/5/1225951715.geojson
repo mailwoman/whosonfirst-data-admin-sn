@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.22,14.91333,-16.18,14.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689138100806: \"3805c28a-2e42-485d-b559-3b45c6beeed6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249794
+        "gn:id":2249794,
+        "ovtr:id":"3805c28a-2e42-485d-b559-3b45c6beeed6"
     },
     "wof:country":"SN",
     "wof:geomhash":"7ea0a29de201f416ddd6b4f3ff46dee5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225951715,
-    "wof:lastmodified":1566649069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koki Gouye",
     "wof:parent_id":1108691493,
     "wof:placetype":"locality",

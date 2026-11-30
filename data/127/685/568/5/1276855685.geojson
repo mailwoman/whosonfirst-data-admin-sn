@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.22,14.48,-16.18,14.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075119219095: \"ade20cf0-50d4-4002-962b-ff0f8d3b5a4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252307
+        "gn:id":2252307,
+        "ovtr:id":"ade20cf0-50d4-4002-962b-ff0f8d3b5a4a"
     },
     "wof:country":"SN",
     "wof:geomhash":"61309b558ad96a7fd6479981d9815964",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276855685,
-    "wof:lastmodified":1566648376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diourbel Sine",
     "wof:parent_id":421187935,
     "wof:placetype":"locality",

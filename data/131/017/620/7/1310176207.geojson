@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.4635,15.9968,-16.4235,16.0368",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182106489491: \"0dd92c9c-3ebd-4e41-a267-af5d58b38c92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248940
+        "gn:id":2248940,
+        "ovtr:id":"0dd92c9c-3ebd-4e41-a267-af5d58b38c92"
     },
     "wof:country":"SN",
     "wof:geomhash":"d8ad7f04c3538b5b803727a55a6cd54d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310176207,
-    "wof:lastmodified":1566648698,
+    "wof:lastmodified":1796066469,
     "wof:name":"MakaToube",
     "wof:parent_id":1108691511,
     "wof:placetype":"locality",

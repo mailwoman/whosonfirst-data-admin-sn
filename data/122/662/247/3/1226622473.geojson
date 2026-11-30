@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.9596,15.6894,-15.9196,15.7294",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196833676102: \"e5bfdec7-3f4d-42e3-91c4-1757b2bf5370\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246695
+        "gn:id":2246695,
+        "ovtr:id":"e5bfdec7-3f4d-42e3-91c4-1757b2bf5370"
     },
     "wof:country":"SN",
     "wof:geomhash":"d0eb7aa8ab2e1848478f1c310b7ee1d9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226622473,
-    "wof:lastmodified":1566649181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petiadji",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

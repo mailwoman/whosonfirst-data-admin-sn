@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.02404,13.56489,-11.98404,13.60489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868306738134: \"a930c0f6-3ea3-4582-85a4-a67ee7ea3988\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2243999
+        "gn:id":2243999,
+        "ovtr:id":"a930c0f6-3ea3-4582-85a4-a67ee7ea3988"
     },
     "wof:country":"SN",
     "wof:geomhash":"395d9ea061c85b20010621eaac623491",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343857237,
-    "wof:lastmodified":1566648111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelimalo",
     "wof:parent_id":1108691497,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.00333,13.79667,-15.96333,13.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070999957837: \"ba478a90-4c89-473a-a8d8-2e512e829974\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244427
+        "gn:id":2244427,
+        "ovtr:id":"ba478a90-4c89-473a-a8d8-2e512e829974"
     },
     "wof:country":"SN",
     "wof:geomhash":"0755dd1701823d52b7cdf7e7b2136d35",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360081171,
-    "wof:lastmodified":1566648747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tioubene",
     "wof:parent_id":1108691475,
     "wof:placetype":"locality",

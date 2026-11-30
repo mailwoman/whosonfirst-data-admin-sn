@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.972,15.36647,-12.932,15.40647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939829345378: \"6ffd289b-ecb1-4c76-94c2-e9b5d8a631d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251678
+        "gn:id":2251678,
+        "ovtr:id":"6ffd289b-ecb1-4c76-94c2-e9b5d8a631d7"
     },
     "wof:country":"SN",
     "wof:geomhash":"bdf7ec8f2a29ab5322b7be501d3c54fb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310671073,
-    "wof:lastmodified":1566648732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganguel-Soule",
     "wof:parent_id":1108691501,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.35028,12.855,-15.31028,12.895",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8524012094996: \"9ca5bc81-18df-49e9-bb03-73a6778b0a75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247016
+        "gn:id":2247016,
+        "ovtr:id":"9ca5bc81-18df-49e9-bb03-73a6778b0a75"
     },
     "wof:country":"SN",
     "wof:geomhash":"e7cea4a46c2105c690815de7a2a717d0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277143161,
-    "wof:lastmodified":1566648361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oudoukar",
     "wof:parent_id":1108691459,
     "wof:placetype":"locality",

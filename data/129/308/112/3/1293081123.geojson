@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.76472,12.40139,-16.72472,12.44139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547956528229: \"01a1d962-d848-4666-804f-9bccf3127d52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2253608
+        "gn:id":2253608,
+        "ovtr:id":"01a1d962-d848-4666-804f-9bccf3127d52"
     },
     "wof:country":"SN",
     "wof:geomhash":"a0a710fc825292441d2431773512cd19",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293081123,
-    "wof:lastmodified":1566648209,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boukote Diola",
     "wof:parent_id":421187971,
     "wof:placetype":"locality",

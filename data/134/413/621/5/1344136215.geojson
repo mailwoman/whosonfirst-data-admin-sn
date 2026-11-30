@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.0503,15.6543,-16.0103,15.6943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462133313056: \"f547e23b-f4bf-46bf-a046-878ccaade902\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251352
+        "gn:id":2251352,
+        "ovtr:id":"f547e23b-f4bf-46bf-a046-878ccaade902"
     },
     "wof:country":"SN",
     "wof:geomhash":"0f337f9ac3e3d565eac525c09a7fea7a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344136215,
-    "wof:lastmodified":1566648077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gouye Mbeute",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.78667,15.01333,-16.74667,15.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977369408752: \"8f4b33b2-22eb-4ab4-8c78-909e5cb2fca9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247802
+        "gn:id":2247802,
+        "ovtr:id":"8f4b33b2-22eb-4ab4-8c78-909e5cb2fca9"
     },
     "wof:country":"SN",
     "wof:geomhash":"7ef2c38011cada47e677dbba0efea516",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226637565,
-    "wof:lastmodified":1566649172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ndiegue",
     "wof:parent_id":1108691499,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.67595,14.21459,-12.63595,14.25459",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977008428651: \"cb84ea76-f342-46db-8042-be5b60ea8151\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250818
+        "gn:id":2250818,
+        "ovtr:id":"cb84ea76-f342-46db-8042-be5b60ea8151"
     },
     "wof:country":"SN",
     "wof:geomhash":"aa73ec33d9376f27b4122dda4cbb6b94",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226341317,
-    "wof:lastmodified":1566649099,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanhanbe",
     "wof:parent_id":1108691485,
     "wof:placetype":"locality",

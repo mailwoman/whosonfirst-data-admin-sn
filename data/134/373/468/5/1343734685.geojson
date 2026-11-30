@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.43667,13.86333,-15.39667,13.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654000344929: \"4f6ddb8b-239f-457c-a904-f03e6b64480a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248956
+        "gn:id":2248956,
+        "ovtr:id":"4f6ddb8b-239f-457c-a904-f03e6b64480a"
     },
     "wof:country":"SN",
     "wof:geomhash":"0355c4530cd657727d5476fe3707b7e7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343734685,
-    "wof:lastmodified":1566648162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maka Handalla",
     "wof:parent_id":1108691481,
     "wof:placetype":"locality",

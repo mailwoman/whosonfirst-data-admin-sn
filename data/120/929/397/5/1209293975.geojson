@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.49861,15.79222,-16.45861,15.83222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099289665847: \"857ceee7-ffaf-467a-bd70-c00cb05d951c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2596087
+        "gn:id":2596087,
+        "ovtr:id":"857ceee7-ffaf-467a-bd70-c00cb05d951c"
     },
     "wof:country":"SN",
     "wof:geomhash":"3e8c5f202d2b3d4a2366e8ef2c209ea3",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209293975,
-    "wof:lastmodified":1566648517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ndiagne Fal",
     "wof:parent_id":85632365,
     "wof:placetype":"locality",

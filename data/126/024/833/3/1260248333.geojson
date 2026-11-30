@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.60833,12.68833,-15.56833,12.72833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593932592424: \"93b95f87-a333-406f-9e8d-23e9ac2bfe82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254558
+        "gn:id":2254558,
+        "ovtr:id":"93b95f87-a333-406f-9e8d-23e9ac2bfe82"
     },
     "wof:country":"SN",
     "wof:geomhash":"2f6c8eb211f9d5aef1adf144c410d883",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260248333,
-    "wof:lastmodified":1566648590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badiandian",
     "wof:parent_id":1108691459,
     "wof:placetype":"locality",

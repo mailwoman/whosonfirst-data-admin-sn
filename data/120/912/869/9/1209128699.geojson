@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.72812,14.27504,-12.68812,14.31504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8242460031278: \"aaeaca89-51fe-4daf-9d7b-e98213222ded\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249307
+        "gn:id":2249307,
+        "ovtr:id":"aaeaca89-51fe-4daf-9d7b-e98213222ded"
     },
     "wof:country":"SN",
     "wof:geomhash":"f3860d3e8593ab7f74aebe4866f631f6",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209128699,
-    "wof:lastmodified":1566648475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lewa Diafoulbe",
     "wof:parent_id":85632365,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.3718,12.67,-12.3318,12.71",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962208369261: \"367cf6f8-9e15-476f-847d-928cee6a658c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254085
+        "gn:id":2254085,
+        "ovtr:id":"367cf6f8-9e15-476f-847d-928cee6a658c"
     },
     "wof:country":"SN",
     "wof:geomhash":"4b647bb01c45679c04a56ba0816d40f0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242837913,
-    "wof:lastmodified":1566648925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batranke",
     "wof:parent_id":1108691463,
     "wof:placetype":"locality",

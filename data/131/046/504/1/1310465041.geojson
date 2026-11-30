@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.55972,12.82722,-15.51972,12.86722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700164840997: \"6502b035-e8f4-4e46-b72c-0e81b5192a54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244214
+        "gn:id":2244214,
+        "ovtr:id":"6502b035-e8f4-4e46-b72c-0e81b5192a54"
     },
     "wof:country":"SN",
     "wof:geomhash":"3ee0f69e15867d958b359a9f8ef324c8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310465041,
-    "wof:lastmodified":1566648644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tourekounda",
     "wof:parent_id":1108691459,
     "wof:placetype":"locality",

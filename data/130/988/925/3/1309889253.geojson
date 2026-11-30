@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.39056,16.06778,-16.35056,16.10778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438460424512: \"9f2d65ff-f654-4e29-80d2-2f2dd557b852\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248932
+        "gn:id":2248932,
+        "ovtr:id":"9f2d65ff-f654-4e29-80d2-2f2dd557b852"
     },
     "wof:country":"SN",
     "wof:geomhash":"e063ad6445add32eb8a0ea4ec1e7d61d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309889253,
-    "wof:lastmodified":1566648815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makhana",
     "wof:parent_id":1108691511,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.58667,13.08,-15.54667,13.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994571130080: \"b4e27c0e-3338-4005-bcf0-8724634c686c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254322
+        "gn:id":2254322,
+        "ovtr:id":"b4e27c0e-3338-4005-bcf0-8724634c686c"
     },
     "wof:country":"SN",
     "wof:geomhash":"c86e98898c20b01149e56b326717bae2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293164117,
-    "wof:lastmodified":1566648286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bambarakounda",
     "wof:parent_id":1108691465,
     "wof:placetype":"locality",

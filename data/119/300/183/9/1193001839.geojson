@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.44222,16.3175,-15.40222,16.3575",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908144620282: \"0a255e51-e7a4-4ba2-9636-a6a1d0c9565a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250139
+        "gn:id":2250139,
+        "ovtr:id":"0a255e51-e7a4-4ba2-9636-a6a1d0c9565a"
     },
     "wof:country":"SN",
     "wof:geomhash":"f42d8f5079c068b2e586a1214ff63ed4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193001839,
-    "wof:lastmodified":1566648557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Mor Ibra",
     "wof:parent_id":421187973,
     "wof:placetype":"locality",

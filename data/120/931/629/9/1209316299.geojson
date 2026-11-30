@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.32,14.78,-16.28,14.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324715387252: \"1746230b-011a-4435-9007-6b0a7a1a9a2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245054
+        "gn:id":2245054,
+        "ovtr:id":"1746230b-011a-4435-9007-6b0a7a1a9a2f"
     },
     "wof:country":"SN",
     "wof:geomhash":"3699419f1b2eb3c123bca780f27cbce8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209316299,
-    "wof:lastmodified":1566648434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taiba Moutoufa",
     "wof:parent_id":85632365,
     "wof:placetype":"locality",

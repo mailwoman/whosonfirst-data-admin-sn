@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.75333,13.23,-15.71333,13.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8433488772196: \"d8a0d49d-863c-453b-a6b2-f714554ae244\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,7 +74,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248820
+        "gn:id":2248820,
+        "ovtr:id":"d8a0d49d-863c-453b-a6b2-f714554ae244"
     },
     "wof:country":"SN",
     "wof:geomhash":"34ec221b791d285ece32104a8eb66953",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1327496683,
-    "wof:lastmodified":1566647977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mansaba",
     "wof:parent_id":1108691465,
     "wof:placetype":"locality",

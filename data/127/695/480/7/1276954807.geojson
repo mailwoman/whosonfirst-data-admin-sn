@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.75333,14.93,-15.71333,14.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476307559419: \"47edb4b4-35cd-4992-8d90-f4bce9c52c26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2253004
+        "gn:id":2253004,
+        "ovtr:id":"47edb4b4-35cd-4992-8d90-f4bce9c52c26"
     },
     "wof:country":"SN",
     "wof:geomhash":"31572fab050363ebdfaa611f9c899631",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276954807,
-    "wof:lastmodified":1566648357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Detie Djone",
     "wof:parent_id":1108691509,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.07109,15.32685,-13.03109,15.36685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604548735060: \"6d866362-e3ec-4a51-bb88-4abbba2f3645\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247789
+        "gn:id":2247789,
+        "ovtr:id":"6d866362-e3ec-4a51-bb88-4abbba2f3645"
     },
     "wof:country":"SN",
     "wof:geomhash":"ec196a05e6e7126dcb962609275ad8ba",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310673983,
-    "wof:lastmodified":1566648731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ndendoury",
     "wof:parent_id":1108691501,
     "wof:placetype":"locality",

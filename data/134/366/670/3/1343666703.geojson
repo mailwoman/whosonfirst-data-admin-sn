@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.87,13.51333,-13.83,13.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164510021784: \"460eae3a-a670-4016-89df-bebc55257291\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244080
+        "gn:id":2244080,
+        "ovtr:id":"460eae3a-a670-4016-89df-bebc55257291"
     },
     "wof:country":"SN",
     "wof:geomhash":"35d97c8ed859735ab9361ce40b308b2c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343666703,
-    "wof:lastmodified":1566648124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wakelibougou",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

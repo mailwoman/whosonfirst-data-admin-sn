@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.23667,13.78,-16.19667,13.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712459263415: \"850e6704-6169-4a41-b099-0ebc74ceb54b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250318
+        "gn:id":2250318,
+        "ovtr:id":"850e6704-6169-4a41-b099-0ebc74ceb54b"
     },
     "wof:country":"SN",
     "wof:geomhash":"86d1a23cf8050ddd87c020152024bfe3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343544927,
-    "wof:lastmodified":1566648056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Lahine Sako",
     "wof:parent_id":1108691475,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.97,14.61333,-15.93,14.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438631021014: \"498a8746-5e94-4c4e-ac7c-a711cdd901c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251931
+        "gn:id":2251931,
+        "ovtr:id":"498a8746-5e94-4c4e-ac7c-a711cdd901c8"
     },
     "wof:country":"SN",
     "wof:geomhash":"c1f50cf62dd28306ae4905372f6ad7b0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259494993,
-    "wof:lastmodified":1566649018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fas Kael",
     "wof:parent_id":421176669,
     "wof:placetype":"locality",

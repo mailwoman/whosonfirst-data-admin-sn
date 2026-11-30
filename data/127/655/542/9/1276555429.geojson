@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.57,14.61333,-16.53,14.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983522967793: \"f6e0eee6-e72d-4d9f-8813-c7c2fe8e87c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254429
+        "gn:id":2254429,
+        "ovtr:id":"f6e0eee6-e72d-4d9f-8813-c7c2fe8e87c0"
     },
     "wof:country":"SN",
     "wof:geomhash":"1de4444aa65c0b3d03282143454f8daa",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276555429,
-    "wof:lastmodified":1566648394,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakopone",
     "wof:parent_id":1108691495,
     "wof:placetype":"locality",

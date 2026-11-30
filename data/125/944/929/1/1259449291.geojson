@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.50333,13.28,-15.46333,13.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114444924516: \"16ba3eba-41f5-4ee2-91f7-e6825175efe3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252154
+        "gn:id":2252154,
+        "ovtr:id":"16ba3eba-41f5-4ee2-91f7-e6825175efe3"
     },
     "wof:country":"SN",
     "wof:geomhash":"7f7957844c403db234c29396690ec95e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259449291,
-    "wof:lastmodified":1566649054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dongoro",
     "wof:parent_id":1108691465,
     "wof:placetype":"locality",

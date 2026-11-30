@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.13667,15.54667,-16.09667,15.58667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052097048501: \"55a3b47c-7fcd-44db-9f58-2ad91a530dda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250101
+        "gn:id":2250101,
+        "ovtr:id":"55a3b47c-7fcd-44db-9f58-2ad91a530dda"
     },
     "wof:country":"SN",
     "wof:geomhash":"619e2677451fe97e1c871217ac1fe3b0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293568535,
-    "wof:lastmodified":1566648259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Ndiougo",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

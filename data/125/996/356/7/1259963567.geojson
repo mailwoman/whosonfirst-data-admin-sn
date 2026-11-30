@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.77,13.86333,-15.73,13.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220291568012: \"22305cab-6951-4b87-8d29-2ff148b8cd67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250248
+        "gn:id":2250248,
+        "ovtr:id":"22305cab-6951-4b87-8d29-2ff148b8cd67"
     },
     "wof:country":"SN",
     "wof:geomhash":"61d5a159193ed75b34a75abb02582b62",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259963567,
-    "wof:lastmodified":1566648977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Mandaye",
     "wof:parent_id":421181825,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.3402,15.9075,-16.3002,15.9475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859882766140: \"5fdef1e5-62dd-4cd4-9086-a9a95fbcc2d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251926
+        "gn:id":2251926,
+        "ovtr:id":"5fdef1e5-62dd-4cd4-9086-a9a95fbcc2d2"
     },
     "wof:country":"SN",
     "wof:geomhash":"b55870fdec9f3b6471fd2861a6bb84bb",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1343941405,
-    "wof:lastmodified":1566648140,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fass",
     "wof:parent_id":1108691511,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-14.42,13.04667,-14.38,13.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015144708907: \"3d701e16-0fd1-4110-90da-65d5ae3d0978\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244165
+        "gn:id":2244165,
+        "ovtr:id":"3d701e16-0fd1-4110-90da-65d5ae3d0978"
     },
     "wof:country":"SN",
     "wof:geomhash":"20e3a40c110ebff0b6a2600640e25321",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1292979103,
-    "wof:lastmodified":1566648275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Velingara Diaoue",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.30333,12.46333,-16.26333,12.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674540559883: \"c27198fd-4f63-40ea-a0ae-a67e1593c100\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244305
+        "gn:id":2244305,
+        "ovtr:id":"c27198fd-4f63-40ea-a0ae-a67e1593c100"
     },
     "wof:country":"SN",
     "wof:geomhash":"1cef89edd2cfdde17a94bd96df7c5174",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209792901,
-    "wof:lastmodified":1566648472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toubakouta",
     "wof:parent_id":421203237,
     "wof:placetype":"locality",

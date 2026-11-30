@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.82,14.68,-15.78,14.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212902950439: \"57a88cdf-fa65-497a-8222-755cd8f5b220\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247493
+        "gn:id":2247493,
+        "ovtr:id":"57a88cdf-fa65-497a-8222-755cd8f5b220"
     },
     "wof:country":"SN",
     "wof:geomhash":"5d7a9ec0221c8ba30979eb55aa7aba84",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293008141,
-    "wof:lastmodified":1566648195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngassaman",
     "wof:parent_id":1108691491,
     "wof:placetype":"locality",

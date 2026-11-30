@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.88546,13.40845,-12.84546,13.44845",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361254331907: \"b0238f2c-01d3-4371-92a5-372703af5984\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245397
+        "gn:id":2245397,
+        "ovtr:id":"b0238f2c-01d3-4371-92a5-372703af5984"
     },
     "wof:country":"SN",
     "wof:geomhash":"f95a1f82877034973831578bc0d9c038",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310706599,
-    "wof:lastmodified":1566648652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sinntiou-Dianke-Makam",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

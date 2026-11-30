@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.83667,13.94667,-14.79667,13.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948960020771: \"c5695f64-1fc4-4e35-934c-642c3b3bc3cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249550
+        "gn:id":2249550,
+        "ovtr:id":"c5695f64-1fc4-4e35-934c-642c3b3bc3cb"
     },
     "wof:country":"SN",
     "wof:geomhash":"f1270ef196562b81cfa64efba4572b4f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209988987,
-    "wof:lastmodified":1566648441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koungneul Sosse",
     "wof:parent_id":421166855,
     "wof:placetype":"locality",

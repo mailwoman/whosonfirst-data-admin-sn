@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.9151,15.6859,-15.8751,15.7259",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8556232679224: \"ca104b63-42fe-474f-b33e-817b887b123a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250294
+        "gn:id":2250294,
+        "ovtr:id":"ca104b63-42fe-474f-b33e-817b887b123a"
     },
     "wof:country":"SN",
     "wof:geomhash":"9e88edadcf9ea0ca13a1c14fe71e7822",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326716639,
-    "wof:lastmodified":1566648003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Madou Dia",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

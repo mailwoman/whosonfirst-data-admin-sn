@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.3448,12.3616,-12.3048,12.4016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763544604386: \"8f881c5d-c419-4a1c-abd6-d194efb0aa4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252499
+        "gn:id":2252499,
+        "ovtr:id":"8f881c5d-c419-4a1c-abd6-d194efb0aa4a"
     },
     "wof:country":"SN",
     "wof:geomhash":"d51b495c993936678e6762060ca3d190",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326801885,
-    "wof:lastmodified":1566647945,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dindefello",
     "wof:parent_id":1108691463,
     "wof:placetype":"locality",

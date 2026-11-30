@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.02,12.99667,-13.98,13.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954877415549: \"e4aaff22-d3bc-47a5-b111-2a3335c5475b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246096
+        "gn:id":2246096,
+        "ovtr:id":"e4aaff22-d3bc-47a5-b111-2a3335c5475b"
     },
     "wof:country":"SN",
     "wof:geomhash":"6010a8ee37107faf7aef6da158c7d8f9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226120773,
-    "wof:lastmodified":1566649152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Diabe",
     "wof:parent_id":1108691471,
     "wof:placetype":"locality",

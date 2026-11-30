@@ -27,6 +27,12 @@
     "lbl:bbox":"-14.25333,13.84667,-14.21333,13.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762945624640: \"b6680c62-b522-4bc5-abf5-01641e390a18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246741
+        "gn:id":2246741,
+        "ovtr:id":"b6680c62-b522-4bc5-abf5-01641e390a18"
     },
     "wof:country":"SN",
     "wof:geomhash":"c777ba69ef1e1ec03c1722e3907fa7a8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276251827,
-    "wof:lastmodified":1566648372,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patoulane Peul",
     "wof:parent_id":1108691483,
     "wof:placetype":"locality",

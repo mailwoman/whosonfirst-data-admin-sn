@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.67,14.01333,-15.63,14.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406020078203: \"f4000332-a3fa-417e-9f79-b811647f86b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247733
+        "gn:id":2247733,
+        "ovtr:id":"f4000332-a3fa-417e-9f79-b811647f86b9"
     },
     "wof:country":"SN",
     "wof:geomhash":"5fb817f2b245ac59425f7f08503f4f84",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259653285,
-    "wof:lastmodified":1566648974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ndiognik",
     "wof:parent_id":1108691477,
     "wof:placetype":"locality",

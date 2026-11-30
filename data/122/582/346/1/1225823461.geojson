@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.37,12.78,-14.33,12.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473568396954: \"6a788d73-929c-4235-b9f8-a98f237690d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246063
+        "gn:id":2246063,
+        "ovtr:id":"6a788d73-929c-4235-b9f8-a98f237690d1"
     },
     "wof:country":"SN",
     "wof:geomhash":"a7a7c310be5821e9561c22b5a8fc4f20",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225823461,
-    "wof:lastmodified":1566649193,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Dimbayel",
     "wof:parent_id":1108691461,
     "wof:placetype":"locality",

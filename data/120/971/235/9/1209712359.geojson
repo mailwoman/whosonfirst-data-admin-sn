@@ -26,6 +26,12 @@
     "lbl:bbox":"-17.06851,14.68447,-17.02851,14.72447",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066448721495: \"7fbc4977-06d3-411e-81dc-d620bcd535ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245138
+        "gn:id":2245138,
+        "ovtr:id":"7fbc4977-06d3-411e-81dc-d620bcd535ae"
     },
     "wof:country":"SN",
     "wof:geomhash":"525a9fcc398f8de8cb56caf71b9e7dff",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209712359,
-    "wof:lastmodified":1566648484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soun Wolof",
     "wof:parent_id":421203459,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.93667,13.99667,-15.89667,14.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929039738425: \"81bbcffc-9a9e-4f0a-909b-efea22772616\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2253367
+        "gn:id":2253367,
+        "ovtr:id":"81bbcffc-9a9e-4f0a-909b-efea22772616"
     },
     "wof:country":"SN",
     "wof:geomhash":"d2e7bb3d5f2fd8474264068971dcc74d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259874745,
-    "wof:lastmodified":1566649049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daga Youdoum",
     "wof:parent_id":421181825,
     "wof:placetype":"locality",

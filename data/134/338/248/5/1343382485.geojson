@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.2702,15.0101,-16.2302,15.0501",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004435753504: \"34eb6a66-eb79-4f49-bc0b-b685f177a234\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244193
+        "gn:id":2244193,
+        "ovtr:id":"34eb6a66-eb79-4f49-bc0b-b685f177a234"
     },
     "wof:country":"SN",
     "wof:geomhash":"76f79681a1c9e6bc26c790b064d2572b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343382485,
-    "wof:lastmodified":1566648049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tyilmakha",
     "wof:parent_id":1108691499,
     "wof:placetype":"locality",

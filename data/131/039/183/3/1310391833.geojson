@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.4259,15.3216,-16.3859,15.3616",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708986346476: \"9da2e731-c1af-4da4-bc71-9adc45216880\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248606
+        "gn:id":2248606,
+        "ovtr:id":"9da2e731-c1af-4da4-bc71-9adc45216880"
     },
     "wof:country":"SN",
     "wof:geomhash":"580acac80b4eed0cba41f0085e658290",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310391833,
-    "wof:lastmodified":1566648683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mbenguene Diavar",
     "wof:parent_id":1108691503,
     "wof:placetype":"locality",

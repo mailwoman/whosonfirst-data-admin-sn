@@ -26,6 +26,12 @@
     "lbl:bbox":"-17.20454,14.78144,-17.16454,14.82144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759490537784: \"249d9a06-b512-49f8-bb6b-7b8f1310bf08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254313
+        "gn:id":2254313,
+        "ovtr:id":"249d9a06-b512-49f8-bb6b-7b8f1310bf08"
     },
     "wof:country":"SN",
     "wof:geomhash":"ca4d8c4d92cd258cb5dca3dc1786a176",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310023597,
-    "wof:lastmodified":1566648728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bambilor",
     "wof:parent_id":421187963,
     "wof:placetype":"locality",

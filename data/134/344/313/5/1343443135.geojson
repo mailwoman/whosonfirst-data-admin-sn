@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.95333,14.08,-14.91333,14.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466492038119: \"d3e2b5d4-51a6-45e9-aa87-31e03f92f1ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245488
+        "gn:id":2245488,
+        "ovtr:id":"d3e2b5d4-51a6-45e9-aa87-31e03f92f1ae"
     },
     "wof:country":"SN",
     "wof:geomhash":"6748ffb5efefe37e1b056afd0ab41019",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343443135,
-    "wof:lastmodified":1566648177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sinntiou Nguerane",
     "wof:parent_id":421166855,
     "wof:placetype":"locality",

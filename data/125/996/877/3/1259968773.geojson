@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.13667,13.68,-16.09667,13.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8696713911678: \"3f691d58-9cdd-4a43-8d5d-60bb39a74980\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250301
+        "gn:id":2250301,
+        "ovtr:id":"3f691d58-9cdd-4a43-8d5d-60bb39a74980"
     },
     "wof:country":"SN",
     "wof:geomhash":"84887bc90567b635596f81b3a4f987e8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259968773,
-    "wof:lastmodified":1566648977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Madi Assine",
     "wof:parent_id":1108691475,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.17,15.81333,-16.13,15.85333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831882784948: \"c65fd7ac-3fd9-4cc1-a775-3e63a2bcbf66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244051
+        "gn:id":2244051,
+        "ovtr:id":"c65fd7ac-3fd9-4cc1-a775-3e63a2bcbf66"
     },
     "wof:country":"SN",
     "wof:geomhash":"7262c314c69efb3e10d7f01904cd50e0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260059433,
-    "wof:lastmodified":1566648636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yadou Laye",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

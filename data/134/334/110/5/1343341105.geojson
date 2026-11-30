@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.2285,15.6944,-16.1885,15.7344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551512928866: \"2c4c9eef-ff48-4f04-9674-f636953db079\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251359
+        "gn:id":2251359,
+        "ovtr:id":"2c4c9eef-ff48-4f04-9674-f636953db079"
     },
     "wof:country":"SN",
     "wof:geomhash":"0db0248df51ff556f863aac6560e1939",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343341105,
-    "wof:lastmodified":1566648141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gouyar Sar",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-13.75333,13.63,-13.71333,13.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739772660766: \"27349243-7fdb-4b6f-82bb-75861bc85193\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245192
+        "gn:id":2245192,
+        "ovtr:id":"27349243-7fdb-4b6f-82bb-75861bc85193"
     },
     "wof:country":"SN",
     "wof:geomhash":"4dec4c0534a3a5c02937fdd3418e5af0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326529279,
-    "wof:lastmodified":1566648013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sotokoto Boulou",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

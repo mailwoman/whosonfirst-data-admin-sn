@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.8954,15.0847,-15.8554,15.1247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465863102515: \"425faefe-87c2-44cd-8cdf-8a722445f7e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254555
+        "gn:id":2254555,
+        "ovtr:id":"425faefe-87c2-44cd-8cdf-8a722445f7e6"
     },
     "wof:country":"SN",
     "wof:geomhash":"f86a76781aa224d5aa3e5ab5dedfb620",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310580557,
-    "wof:lastmodified":1566648735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Badiane",
     "wof:parent_id":1108691503,
     "wof:placetype":"locality",

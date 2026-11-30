@@ -13,6 +13,12 @@
     "lbl:bbox":"-16.72,14.39667,-16.68,14.43667",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905092181480: \"30233d49-32b6-4c47-b505-149cfe693ea8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":10.0,
@@ -50,6 +56,7 @@
     "wof:concordances":{
         "gn:id":2244786,
         "gp:id":1418257,
+        "ovtr:id":"30233d49-32b6-4c47-b505-149cfe693ea8",
         "qs_pg:id":1150213
     },
     "wof:country":"SN",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":421177261,
-    "wof:lastmodified":1566648829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiadiaye",
     "wof:parent_id":421185475,
     "wof:placetype":"locality",

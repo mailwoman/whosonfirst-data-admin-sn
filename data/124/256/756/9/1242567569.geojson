@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.32,13.61333,-16.28,13.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403031655880: \"05d77601-7f1f-4631-ac88-efefeb9f76de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249034
+        "gn:id":2249034,
+        "ovtr:id":"05d77601-7f1f-4631-ac88-efefeb9f76de"
     },
     "wof:country":"SN",
     "wof:geomhash":"1ac78738a4a2f180b22d90f3591013e5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242567569,
-    "wof:lastmodified":1566648884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madina Djikoye",
     "wof:parent_id":421187969,
     "wof:placetype":"locality",

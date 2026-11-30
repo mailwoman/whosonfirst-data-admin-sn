@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.20582,15.41768,-13.16582,15.45768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647120110094: \"196d617d-9ae8-489a-be82-980fde525784\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251794
+        "gn:id":2251794,
+        "ovtr:id":"196d617d-9ae8-489a-be82-980fde525784"
     },
     "wof:country":"SN",
     "wof:geomhash":"872981569e5747aa7d927df7f44920cd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193248753,
-    "wof:lastmodified":1566648559,
+    "wof:lastmodified":1796066469,
     "wof:name":"Foume Hara Demboube",
     "wof:parent_id":1108691501,
     "wof:placetype":"locality",

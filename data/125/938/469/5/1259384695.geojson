@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.82,14.79667,-15.78,14.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365507670507: \"d94c23fd-c3f3-47c8-ac69-d0df3bc15213\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250274
+        "gn:id":2250274,
+        "ovtr:id":"d94c23fd-c3f3-47c8-ac69-d0df3bc15213"
     },
     "wof:country":"SN",
     "wof:geomhash":"f85c05750c330ed97df133349936c200",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259384695,
-    "wof:lastmodified":1566648970,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Makouba Kebe",
     "wof:parent_id":421176669,
     "wof:placetype":"locality",

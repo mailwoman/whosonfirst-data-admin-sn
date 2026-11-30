@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.71028,12.63389,-15.67028,12.67389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167108678294: \"1c022699-6b95-4578-864e-5c1d01d3cbf4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2253642
+        "gn:id":2253642,
+        "ovtr:id":"1c022699-6b95-4578-864e-5c1d01d3cbf4"
     },
     "wof:country":"SN",
     "wof:geomhash":"fb967f8ae58014c69d175d95a53ef696",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209069641,
-    "wof:lastmodified":1566648450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boudhie Samine",
     "wof:parent_id":85632365,
     "wof:placetype":"locality",

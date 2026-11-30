@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.68667,13.66333,-13.64667,13.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232876278026: \"64bca288-258b-48a5-9e68-b4fe26646ef0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245940
+        "gn:id":2245940,
+        "ovtr:id":"64bca288-258b-48a5-9e68-b4fe26646ef0"
     },
     "wof:country":"SN",
     "wof:geomhash":"310a159b6ef7387465241317bc7bc2df",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309837875,
-    "wof:lastmodified":1566648787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Manfinn",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.33861,15.73111,-16.29861,15.77111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305041882773: \"36aab7c7-3931-4e21-96d3-d2b55e710796\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2243979
+        "gn:id":2243979,
+        "ovtr:id":"36aab7c7-3931-4e21-96d3-d2b55e710796"
     },
     "wof:country":"SN",
     "wof:geomhash":"67a57797e5ad8a635eb8d41740310e5b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326816777,
-    "wof:lastmodified":1566647940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yerwaye",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

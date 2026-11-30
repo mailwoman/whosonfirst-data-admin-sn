@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.3029,15.4516,-15.2629,15.4916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782184096841: \"85a457e2-14f8-451b-97a7-4023ada8b3ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247406
+        "gn:id":2247406,
+        "ovtr:id":"85a457e2-14f8-451b-97a7-4023ada8b3ba"
     },
     "wof:country":"SN",
     "wof:geomhash":"683ecda5cd808ec732e0209a8e457762",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309698695,
-    "wof:lastmodified":1566648804,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gouloum",
     "wof:parent_id":1108691509,
     "wof:placetype":"locality",

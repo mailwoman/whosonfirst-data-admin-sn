@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.2549,12.7507,-12.2149,12.7907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254855722551: \"ae5cf84d-73c5-43b5-9f2e-b5b54171bd5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254226
+        "gn:id":2254226,
+        "ovtr:id":"ae5cf84d-73c5-43b5-9f2e-b5b54171bd5e"
     },
     "wof:country":"SN",
     "wof:geomhash":"47cfc1b6c198d443137d9e387f43d01b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209787315,
-    "wof:lastmodified":1566648481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bantakokouta",
     "wof:parent_id":1108691463,
     "wof:placetype":"locality",

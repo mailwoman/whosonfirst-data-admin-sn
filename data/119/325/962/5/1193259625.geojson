@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.28667,13.26333,-15.24667,13.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475468086625: \"ba27add2-b561-4022-8f8a-30fee004b3ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249013
+        "gn:id":2249013,
+        "ovtr:id":"ba27add2-b561-4022-8f8a-30fee004b3ed"
     },
     "wof:country":"SN",
     "wof:geomhash":"aace99d8a0386d9ee291ef1bf53d890c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193259625,
-    "wof:lastmodified":1566648568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madina Sayindi",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

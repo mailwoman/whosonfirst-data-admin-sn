@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.3959,15.8545,-16.3559,15.8945",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278417971666: \"2d39ffa3-3c47-4b7f-ab70-256460b2554b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244039
+        "gn:id":2244039,
+        "ovtr:id":"2d39ffa3-3c47-4b7f-ab70-256460b2554b"
     },
     "wof:country":"SN",
     "wof:geomhash":"045a1deebe1edce684ad550b2cb6efa3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327317185,
-    "wof:lastmodified":1566647931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yamane",
     "wof:parent_id":1108691511,
     "wof:placetype":"locality",

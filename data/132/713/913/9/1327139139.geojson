@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.03667,13.94667,-13.99667,13.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128060166691: \"7ee9a928-9c84-4ac4-bd7f-44f62a831c4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254217
+        "gn:id":2254217,
+        "ovtr:id":"7ee9a928-9c84-4ac4-bd7f-44f62a831c4b"
     },
     "wof:country":"SN",
     "wof:geomhash":"aa9921a733cb5e8dc8315c6e6151d928",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327139139,
-    "wof:lastmodified":1566647971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bantangueul",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

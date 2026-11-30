@@ -27,6 +27,12 @@
     "lbl:bbox":"-13.38667,13.68,-13.34667,13.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943116329713: \"29cd39c6-df9a-4713-8d9d-2a84a994989d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247122
+        "gn:id":2247122,
+        "ovtr:id":"29cd39c6-df9a-4713-8d9d-2a84a994989d"
     },
     "wof:country":"SN",
     "wof:geomhash":"d91222a1dfc20cc7c267328b9bbfbc01",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226574749,
-    "wof:lastmodified":1566649122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Noumouyel",
     "wof:parent_id":1108691485,
     "wof:placetype":"locality",

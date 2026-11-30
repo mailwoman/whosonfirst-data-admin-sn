@@ -27,6 +27,12 @@
     "lbl:bbox":"-15.87143,14.06351,-15.83143,14.10351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243322331783: \"5594176f-9ea9-449c-bbc3-2062cd15cadd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249547
+        "gn:id":2249547,
+        "ovtr:id":"5594176f-9ea9-449c-bbc3-2062cd15cadd"
     },
     "wof:country":"SN",
     "wof:geomhash":"ac18d02751eaffa44fc165cfdaff0412",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326525595,
-    "wof:lastmodified":1566648012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kounias",
     "wof:parent_id":421181825,
     "wof:placetype":"locality",

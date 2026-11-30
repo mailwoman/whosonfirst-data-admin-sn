@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.8984,15.4203,-15.8584,15.4603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381810842647: \"2a69a392-4dfc-4c30-8851-579914502f35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2253998
+        "gn:id":2253998,
+        "ovtr:id":"2a69a392-4dfc-4c30-8851-579914502f35"
     },
     "wof:country":"SN",
     "wof:geomhash":"fba2838301398b18f3b134d8d8b88287",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293466215,
-    "wof:lastmodified":1566648217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belgarki",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

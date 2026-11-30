@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.42,13.01333,-14.38,13.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186701055420: \"18ab1454-2f45-437a-a1de-f4c0c60bc5f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246128
+        "gn:id":2246128,
+        "ovtr:id":"18ab1454-2f45-437a-a1de-f4c0c60bc5f8"
     },
     "wof:country":"SN",
     "wof:geomhash":"eee7a779d9627b8b2c7bb109b32644d0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276959817,
-    "wof:lastmodified":1566648358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Boido Pitiame",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

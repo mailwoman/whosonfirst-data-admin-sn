@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.38667,13.14667,-14.34667,13.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006617215177: \"c2de2e66-74c1-441a-a2b2-5ec1ad89286a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246100
+        "gn:id":2246100,
+        "ovtr:id":"c2de2e66-74c1-441a-a2b2-5ec1ad89286a"
     },
     "wof:country":"SN",
     "wof:geomhash":"24fad373b4383811213b41e3f333f3b9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293079187,
-    "wof:lastmodified":1566648192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Demba So",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.50333,12.74667,-14.46333,12.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620320603683: \"b56dae9f-a86f-4d7c-a5bf-aa42c8f19f58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250827
+        "gn:id":2250827,
+        "ovtr:id":"b56dae9f-a86f-4d7c-a5bf-aa42c8f19f58"
     },
     "wof:country":"SN",
     "wof:geomhash":"ed5391be97136a150647b63b6667ab0a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293478059,
-    "wof:lastmodified":1566648235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanikoro",
     "wof:parent_id":1108691461,
     "wof:placetype":"locality",

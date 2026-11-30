@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.87,13.03,-14.83,13.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520197474202: \"daa32070-e791-42c2-930f-8288bd52239e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251040
+        "gn:id":2251040,
+        "ovtr:id":"daa32070-e791-42c2-930f-8288bd52239e"
     },
     "wof:country":"SN",
     "wof:geomhash":"616fa285f3e3017cfab4dd167800a959",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259860609,
-    "wof:lastmodified":1566649059,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadiamari",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

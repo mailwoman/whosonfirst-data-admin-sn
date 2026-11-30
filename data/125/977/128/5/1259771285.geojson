@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.05333,13.08,-14.01333,13.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8039681755503: \"43efe432-b8ed-43c8-ab24-22ec77893b04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249476
+        "gn:id":2249476,
+        "ovtr:id":"43efe432-b8ed-43c8-ab24-22ec77893b04"
     },
     "wof:country":"SN",
     "wof:geomhash":"3c3ac7aaa7d11153fbc70a71f02dfda0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259771285,
-    "wof:lastmodified":1566649000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koutanto",
     "wof:parent_id":1108691471,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.5354,15.3492,-16.4954,15.3892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653930403353: \"03b6e795-7957-4aaa-81f7-9ce3c8af78ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252439
+        "gn:id":2252439,
+        "ovtr:id":"03b6e795-7957-4aaa-81f7-9ce3c8af78ab"
     },
     "wof:country":"SN",
     "wof:geomhash":"3215cf552de8c610d7f40f32232665a9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259569499,
-    "wof:lastmodified":1566649045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diokoul Diavrigne",
     "wof:parent_id":1108691503,
     "wof:placetype":"locality",

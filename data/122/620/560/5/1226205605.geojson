@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.72,13.26333,-15.68,13.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357460935212: \"c406151c-e64d-4ab7-8385-d6885248c61e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251163
+        "gn:id":2251163,
+        "ovtr:id":"c406151c-e64d-4ab7-8385-d6885248c61e"
     },
     "wof:country":"SN",
     "wof:geomhash":"721b0e7f142a7e6eb75a17920474bbfb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226205605,
-    "wof:lastmodified":1566649092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamdalaye II",
     "wof:parent_id":1108691465,
     "wof:placetype":"locality",

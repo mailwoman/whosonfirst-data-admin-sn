@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.72,13.93,-15.68,13.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167593431314: \"c46be195-0608-441a-8a89-b9ed472a3fec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245304
+        "gn:id":2245304,
+        "ovtr:id":"c46be195-0608-441a-8a89-b9ed472a3fec"
     },
     "wof:country":"SN",
     "wof:geomhash":"1cd1f834d628ff12a62ab743d3c6dc4c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259352641,
-    "wof:lastmodified":1566649036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sintiou Tiako",
     "wof:parent_id":1108691477,
     "wof:placetype":"locality",

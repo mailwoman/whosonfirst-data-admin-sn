@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.4064,15.28301,-13.3664,15.32301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293920276737: \"33266198-1b88-4732-b0a4-561dd37bc4ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6644077
+        "gn:id":6644077,
+        "ovtr:id":"33266198-1b88-4732-b0a4-561dd37bc4ef"
     },
     "wof:country":"SN",
     "wof:geomhash":"67720585e66b682102ac80e901be60a7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310673947,
-    "wof:lastmodified":1566648732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boulidow",
     "wof:parent_id":1108691501,
     "wof:placetype":"locality",

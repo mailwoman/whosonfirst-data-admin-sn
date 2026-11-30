@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.88667,14.34667,-15.84667,14.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065302496192: \"3bdf9934-0215-48c6-8a12-c9c14aa0401b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252426
+        "gn:id":2252426,
+        "ovtr:id":"3bdf9934-0215-48c6-8a12-c9c14aa0401b"
     },
     "wof:country":"SN",
     "wof:geomhash":"84603064bff9a637a3b573365ed9bad3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242573709,
-    "wof:lastmodified":1566648867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diolofene",
     "wof:parent_id":1108691479,
     "wof:placetype":"locality",

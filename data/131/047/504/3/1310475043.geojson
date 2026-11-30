@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.36305,15.62714,-13.32305,15.66714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8846102992198: \"2b4074ca-50f2-47b0-9ec1-039db553d0eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245410
+        "gn:id":2245410,
+        "ovtr:id":"2b4074ca-50f2-47b0-9ec1-039db553d0eb"
     },
     "wof:country":"SN",
     "wof:geomhash":"d45bd9a50fabcf8e415abb4c501d22f2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310475043,
-    "wof:lastmodified":1566648658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sintiou Boyenadji",
     "wof:parent_id":890424907,
     "wof:placetype":"locality",

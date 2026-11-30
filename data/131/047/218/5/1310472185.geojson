@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.40059,15.98799,-13.36059,16.02799",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894983350895: \"6202f9fa-b65a-443f-885a-a67923722ca8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6645331
+        "gn:id":6645331,
+        "ovtr:id":"6202f9fa-b65a-443f-885a-a67923722ca8"
     },
     "wof:country":"SN",
     "wof:geomhash":"0ff10473b54896fbb05c8e4ad8e23be9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310472185,
-    "wof:lastmodified":1566648658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ouro Diawdi",
     "wof:parent_id":890424907,
     "wof:placetype":"locality",

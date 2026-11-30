@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.42,14.11333,-16.38,14.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532308847110: \"f72381f6-4a99-4ed5-983c-b2e3b6415340\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251332
+        "gn:id":2251332,
+        "ovtr:id":"f72381f6-4a99-4ed5-983c-b2e3b6415340"
     },
     "wof:country":"SN",
     "wof:geomhash":"7ba386398a4ea01b1fc9db181575d0b3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259777875,
-    "wof:lastmodified":1566649001,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guague Modi",
     "wof:parent_id":421187969,
     "wof:placetype":"locality",

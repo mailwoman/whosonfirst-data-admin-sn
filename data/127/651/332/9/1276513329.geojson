@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.57,13.19667,-15.53,13.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106274706006: \"b67e57af-54cf-4fc7-b2a1-f91210229e91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245866
+        "gn:id":2245866,
+        "ovtr:id":"b67e57af-54cf-4fc7-b2a1-f91210229e91"
     },
     "wof:country":"SN",
     "wof:geomhash":"2b5732d06713f99ee5c79ddb7a20d21c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276513329,
-    "wof:lastmodified":1566648347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Pate Dialo",
     "wof:parent_id":1108691465,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.33667,15.14667,-16.29667,15.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843536921183: \"953701fb-afec-4196-9398-d027901ddfc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251754
+        "gn:id":2251754,
+        "ovtr:id":"953701fb-afec-4196-9398-d027901ddfc9"
     },
     "wof:country":"SN",
     "wof:geomhash":"3d1a7bc38dfd3e006f1fc6e5040ac3c2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327225395,
-    "wof:lastmodified":1566647967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gad Niakhar",
     "wof:parent_id":1108691499,
     "wof:placetype":"locality",

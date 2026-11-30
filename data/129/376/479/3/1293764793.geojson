@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.87,12.76333,-14.83,12.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819729892341: \"2e34df6d-ec9e-4eb8-b9a3-c5214c9d2467\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245885
+        "gn:id":2245885,
+        "ovtr:id":"2e34df6d-ec9e-4eb8-b9a3-c5214c9d2467"
     },
     "wof:country":"SN",
     "wof:geomhash":"f7ed96edbcd3de41506b2f6408f8c56e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293764793,
-    "wof:lastmodified":1566648230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Omar",
     "wof:parent_id":1108691461,
     "wof:placetype":"locality",

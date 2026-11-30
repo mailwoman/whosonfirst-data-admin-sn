@@ -26,6 +26,12 @@
     "lbl:bbox":"-17.08163,14.51487,-17.04163,14.55487",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8556389844556: \"142a15b1-6061-49ef-ae08-43fc252ae010\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2595414
+        "gn:id":2595414,
+        "ovtr:id":"142a15b1-6061-49ef-ae08-43fc252ae010"
     },
     "wof:country":"SN",
     "wof:geomhash":"7e8da2569870ac4bb298ac7eb1e68972",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209910991,
-    "wof:lastmodified":1566648442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiafoura",
     "wof:parent_id":421185475,
     "wof:placetype":"locality",

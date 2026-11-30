@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.79536,16.59049,-14.75536,16.63049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215103660395: \"46d88f58-5225-4edf-bec5-678baf232114\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249201
+        "gn:id":2249201,
+        "ovtr:id":"46d88f58-5225-4edf-bec5-678baf232114"
     },
     "wof:country":"SN",
     "wof:geomhash":"d86fe652dec51db25b9630e65e94c567",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209077041,
-    "wof:lastmodified":1566648438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Louguere Baba",
     "wof:parent_id":85632365,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-15.92,14.14667,-15.88,14.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8414033654383: \"2d78984d-487a-430d-b15c-3620c56b77d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251613
+        "gn:id":2251613,
+        "ovtr:id":"2d78984d-487a-430d-b15c-3620c56b77d3"
     },
     "wof:country":"SN",
     "wof:geomhash":"72529da1dbe9ab0b67da8fc8e38fc50a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276140743,
-    "wof:lastmodified":1566648370,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gatie Peulh",
     "wof:parent_id":1108691479,
     "wof:placetype":"locality",

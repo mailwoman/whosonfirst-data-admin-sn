@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.40333,13.79667,-13.36333,13.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432938197447: \"fcc658de-1e87-4f34-a9d9-d0fb0b7e4851\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254267
+        "gn:id":2254267,
+        "ovtr:id":"fcc658de-1e87-4f34-a9d9-d0fb0b7e4851"
     },
     "wof:country":"SN",
     "wof:geomhash":"7eb928fd4a768f2014b2110f9ed93c7d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310600321,
-    "wof:lastmodified":1566648739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banfara Demandaou",
     "wof:parent_id":1108691485,
     "wof:placetype":"locality",

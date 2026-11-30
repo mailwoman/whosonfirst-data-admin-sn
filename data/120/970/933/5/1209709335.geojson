@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.57,13.76333,-15.53,13.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305117447245: \"0289600a-899f-415c-a308-0ede9124f8ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250106
+        "gn:id":2250106,
+        "ovtr:id":"0289600a-899f-415c-a308-0ede9124f8ff"
     },
     "wof:country":"SN",
     "wof:geomhash":"b750a9dfb80f4b7cdfdab717076a8d90",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209709335,
-    "wof:lastmodified":1566648469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Ndiankou",
     "wof:parent_id":1108691475,
     "wof:placetype":"locality",

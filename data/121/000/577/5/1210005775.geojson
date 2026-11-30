@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.90333,13.89667,-15.86333,13.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8523943253877: \"c2376309-f0e5-4832-8272-f2e9d90ad1a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250265
+        "gn:id":2250265,
+        "ovtr:id":"c2376309-f0e5-4832-8272-f2e9d90ad1a3"
     },
     "wof:country":"SN",
     "wof:geomhash":"b5cd1e96419737e9bd7aba1f67ffd861",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210005775,
-    "wof:lastmodified":1566648548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Malik Diao",
     "wof:parent_id":421181825,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.63667,13.93,-15.59667,13.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8713850864761: \"ea06d3ce-d95f-4daf-ae5f-f0f0683074ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2253389
+        "gn:id":2253389,
+        "ovtr:id":"ea06d3ce-d95f-4daf-ae5f-f0f0683074ce"
     },
     "wof:country":"SN",
     "wof:geomhash":"1b09bfed7d0b5c2e809c45241d717533",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327107125,
-    "wof:lastmodified":1566648035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dagaballa",
     "wof:parent_id":1108691477,
     "wof:placetype":"locality",

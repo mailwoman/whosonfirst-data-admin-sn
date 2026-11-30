@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.32,14.06333,-15.28,14.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8993279089914: \"8121ebca-9243-4430-b0ff-94e698aec336\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248912
+        "gn:id":2248912,
+        "ovtr:id":"8121ebca-9243-4430-b0ff-94e698aec336"
     },
     "wof:country":"SN",
     "wof:geomhash":"8a3e85f604e7a81a86f222a03b8d8644",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225913845,
-    "wof:lastmodified":1566649129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maleme Hodar",
     "wof:parent_id":1108691489,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.34139,15.88389,-16.30139,15.92389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246635649327: \"2ae656e0-52b0-472c-a6d2-bf563a90eaee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249908
+        "gn:id":2249908,
+        "ovtr:id":"2ae656e0-52b0-472c-a6d2-bf563a90eaee"
     },
     "wof:country":"SN",
     "wof:geomhash":"fa7f56e68f89b65f62a27eff999991d3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259950917,
-    "wof:lastmodified":1566649028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khetet Gaye",
     "wof:parent_id":1108691511,
     "wof:placetype":"locality",

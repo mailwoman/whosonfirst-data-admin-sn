@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.87,14.36333,-14.83,14.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190409420806: \"2d0a7bb2-e8c6-4c60-8564-b33b3188a8f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252339
+        "gn:id":2252339,
+        "ovtr:id":"2d0a7bb2-e8c6-4c60-8564-b33b3188a8f7"
     },
     "wof:country":"SN",
     "wof:geomhash":"e4277956abf68a6f9d7cdc0727ecf958",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276409695,
-    "wof:lastmodified":1566648382,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dioulmake Diabel",
     "wof:parent_id":421166855,
     "wof:placetype":"locality",

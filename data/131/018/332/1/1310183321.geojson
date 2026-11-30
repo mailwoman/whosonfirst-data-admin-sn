@@ -27,6 +27,12 @@
     "lbl:bbox":"-14.27,12.79667,-14.23,12.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202542245592: \"383ee4da-a16b-413b-876e-8d70a5fbceff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245467
+        "gn:id":2245467,
+        "ovtr:id":"383ee4da-a16b-413b-876e-8d70a5fbceff"
     },
     "wof:country":"SN",
     "wof:geomhash":"69671f1bb2734603167f57c49c8d1604",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310183321,
-    "wof:lastmodified":1566648691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sintian Kelefa",
     "wof:parent_id":1108691461,
     "wof:placetype":"locality",

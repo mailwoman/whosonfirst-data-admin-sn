@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.29,12.7425,-15.25,12.7825",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280435819275: \"180c3bc3-8800-42ce-9696-0b6c741761ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246756
+        "gn:id":2246756,
+        "ovtr:id":"180c3bc3-8800-42ce-9696-0b6c741761ab"
     },
     "wof:country":"SN",
     "wof:geomhash":"c7591c5ce68db214eee8d47729caa7d2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292964089,
-    "wof:lastmodified":1566648270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patekounda",
     "wof:parent_id":1108691457,
     "wof:placetype":"locality",

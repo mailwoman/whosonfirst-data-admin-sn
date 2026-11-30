@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.4812,15.2458,-14.4412,15.2858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934750120122: \"1e7fda00-41a7-4213-b18d-fce68e7a44e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2243958
+        "gn:id":2243958,
+        "ovtr:id":"1e7fda00-41a7-4213-b18d-fce68e7a44e7"
     },
     "wof:country":"SN",
     "wof:geomhash":"9cc1f0b4ceb4a846a49743d418449774",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309788619,
-    "wof:lastmodified":1566648793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yonofere",
     "wof:parent_id":1108691507,
     "wof:placetype":"locality",

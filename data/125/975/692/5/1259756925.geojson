@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.73983,16.0966,-13.69983,16.1366",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388374362743: \"21fb285f-c4c0-4d87-89a0-4c18a85844ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6645344
+        "gn:id":6645344,
+        "ovtr:id":"21fb285f-c4c0-4d87-89a0-4c18a85844ec"
     },
     "wof:country":"SN",
     "wof:geomhash":"e577730904675bb95d0ae6c28f703340",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259756925,
-    "wof:lastmodified":1566649056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diorbivol Station",
     "wof:parent_id":890424907,
     "wof:placetype":"locality",

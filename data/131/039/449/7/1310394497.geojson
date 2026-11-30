@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.90333,13.66333,-15.86333,13.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847764582423: \"bad65f31-0500-46db-b851-1835db5ef5a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250522
+        "gn:id":2250522,
+        "ovtr:id":"bad65f31-0500-46db-b851-1835db5ef5a8"
     },
     "wof:country":"SN",
     "wof:geomhash":"4250e6affbbe597298390e7bfb69bd7d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310394497,
-    "wof:lastmodified":1566648682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Ali Samba",
     "wof:parent_id":1108691475,
     "wof:placetype":"locality",

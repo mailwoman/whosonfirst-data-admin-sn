@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.88667,13.83,-13.84667,13.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831734223446: \"b369772f-81af-4bb8-80a4-5bf72d7bda56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245273
+        "gn:id":2245273,
+        "ovtr:id":"b369772f-81af-4bb8-80a4-5bf72d7bda56"
     },
     "wof:country":"SN",
     "wof:geomhash":"f72342651130fec74f9f23fcbdca79c2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226147941,
-    "wof:lastmodified":1566649131,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sitadian",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

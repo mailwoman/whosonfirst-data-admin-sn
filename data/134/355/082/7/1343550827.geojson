@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.88667,14.36333,-15.84667,14.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490496705899: \"6cccd1b1-d753-4727-8409-1eca6d25a3a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250001
+        "gn:id":2250001,
+        "ovtr:id":"6cccd1b1-d753-4727-8409-1eca6d25a3a3"
     },
     "wof:country":"SN",
     "wof:geomhash":"888ee3bcd0b913bfb2ad3c13540ef1f3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343550827,
-    "wof:lastmodified":1566648063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Seni",
     "wof:parent_id":1108691491,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.57,12.64667,-15.53,12.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985188082314: \"2bc047ca-e943-4803-8126-5cd6dc9f9023\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244975
+        "gn:id":2244975,
+        "ovtr:id":"2bc047ca-e943-4803-8126-5cd6dc9f9023"
     },
     "wof:country":"SN",
     "wof:geomhash":"3ec8d136478fdab602e2d74885697ead",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343933661,
-    "wof:lastmodified":1566648134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanbanaba",
     "wof:parent_id":1108691459,
     "wof:placetype":"locality",

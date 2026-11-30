@@ -26,6 +26,12 @@
     "lbl:bbox":"-17.27315,14.73266,-17.23315,14.77266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802534554174: \"61df3701-a465-4837-8e5d-dcc3e6bcffad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249543
+        "gn:id":2249543,
+        "ovtr:id":"61df3701-a465-4837-8e5d-dcc3e6bcffad"
     },
     "wof:country":"SN",
     "wof:geomhash":"4b2e25fe085916644c8a91edd15841f6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242878207,
-    "wof:lastmodified":1566648858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kounoun",
     "wof:parent_id":421187963,
     "wof:placetype":"locality",

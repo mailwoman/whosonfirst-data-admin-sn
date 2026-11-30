@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.50333,12.99667,-14.46333,13.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422453265872: \"b72e83a2-e483-465c-91ee-f78246c25142\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245761
+        "gn:id":2245761,
+        "ovtr:id":"b72e83a2-e483-465c-91ee-f78246c25142"
     },
     "wof:country":"SN",
     "wof:geomhash":"910732581d2e3cf8374ac02991a509ca",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293577323,
-    "wof:lastmodified":1566648252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Yoba Mbalo",
     "wof:parent_id":1108691461,
     "wof:placetype":"locality",

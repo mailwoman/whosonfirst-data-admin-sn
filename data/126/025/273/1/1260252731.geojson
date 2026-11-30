@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.53623,16.09099,-13.49623,16.13099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231875633107: \"8f6a02d4-7d2a-4bab-880d-ce2283582dd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6645339
+        "gn:id":6645339,
+        "ovtr:id":"8f6a02d4-7d2a-4bab-880d-ce2283582dd2"
     },
     "wof:country":"SN",
     "wof:geomhash":"f00358f9f60899f9b0a0dd4e7d4b5e90",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260252731,
-    "wof:lastmodified":1566648595,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dial Foulbe",
     "wof:parent_id":890424907,
     "wof:placetype":"locality",

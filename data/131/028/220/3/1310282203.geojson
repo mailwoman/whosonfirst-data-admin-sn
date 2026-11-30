@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.0825,12.89306,-16.0425,12.93306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581109841217: \"744c3044-b8ea-4094-b6f0-89c42466281a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252211
+        "gn:id":2252211,
+        "ovtr:id":"744c3044-b8ea-4094-b6f0-89c42466281a"
     },
     "wof:country":"SN",
     "wof:geomhash":"dc3ff2195c339e9c0370e84858e70d10",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310282203,
-    "wof:lastmodified":1566648700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Djipakoum",
     "wof:parent_id":421203235,
     "wof:placetype":"locality",

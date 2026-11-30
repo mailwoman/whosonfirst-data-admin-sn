@@ -26,6 +26,12 @@
     "lbl:bbox":"-11.87368,13.08535,-11.83368,13.12535",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017195091477: \"a9946738-96cd-4c3e-92aa-99b0a4b844d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246296
+        "gn:id":2246296,
+        "ovtr:id":"a9946738-96cd-4c3e-92aa-99b0a4b844d4"
     },
     "wof:country":"SN",
     "wof:geomhash":"dfe271be6b050278f910e1ea963daeca",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310572769,
-    "wof:lastmodified":1566648721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sanbaranbougou",
     "wof:parent_id":1108691467,
     "wof:placetype":"locality",

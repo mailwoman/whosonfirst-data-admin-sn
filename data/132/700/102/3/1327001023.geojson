@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.69861,15.98972,-15.65861,16.02972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182002114524: \"5fde2eb2-49d0-424c-9fa2-87bf120e1238\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2253457
+        "gn:id":2253457,
+        "ovtr:id":"5fde2eb2-49d0-424c-9fa2-87bf120e1238"
     },
     "wof:country":"SN",
     "wof:geomhash":"7ca20af11318139ebadc3a91530abc65",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327001023,
-    "wof:lastmodified":1566647932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bowde Doudal",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

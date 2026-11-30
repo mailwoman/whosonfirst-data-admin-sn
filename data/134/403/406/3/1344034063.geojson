@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.9842,15.6901,-15.9442,15.7301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591135217592: \"c1cfad63-762c-4994-8edc-ffbd879dea2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248097
+        "gn:id":2248097,
+        "ovtr:id":"c1cfad63-762c-4994-8edc-ffbd879dea2b"
     },
     "wof:country":"SN",
     "wof:geomhash":"75b8746d2e79ec78b840292b0fc666f7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344034063,
-    "wof:lastmodified":1566648152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ndalarlo",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

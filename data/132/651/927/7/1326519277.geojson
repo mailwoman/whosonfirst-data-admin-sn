@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.85333,13.96333,-15.81333,14.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678656132588: \"cff809f5-b495-4ea5-8425-28caa1501df2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248961
+        "gn:id":2248961,
+        "ovtr:id":"cff809f5-b495-4ea5-8425-28caa1501df2"
     },
     "wof:country":"SN",
     "wof:geomhash":"3e17e9194251dd51e0d23dfdf7725d4d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326519277,
-    "wof:lastmodified":1566647950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maka Fas",
     "wof:parent_id":421181825,
     "wof:placetype":"locality",

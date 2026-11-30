@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.28667,13.88,-16.24667,13.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426178811506: \"218bfd69-2c63-4124-a719-1415cb317bb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247986
+        "gn:id":2247986,
+        "ovtr:id":"218bfd69-2c63-4124-a719-1415cb317bb5"
     },
     "wof:country":"SN",
     "wof:geomhash":"cd905e5be9a391a795ef9687fda301ec",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259377661,
-    "wof:lastmodified":1566648982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ndiaguene Isoup",
     "wof:parent_id":421187969,
     "wof:placetype":"locality",

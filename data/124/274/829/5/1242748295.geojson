@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.73049,14.69004,-12.69049,14.73004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714134707184: \"125234ac-8db5-4e42-9cb1-c0aa34b907cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244573
+        "gn:id":2244573,
+        "ovtr:id":"125234ac-8db5-4e42-9cb1-c0aa34b907cf"
     },
     "wof:country":"SN",
     "wof:geomhash":"e28ce564984b4a4f88eecdaad23f87d2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242748295,
-    "wof:lastmodified":1566648856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiengolel Demba Djibi",
     "wof:parent_id":1108691501,
     "wof:placetype":"locality",

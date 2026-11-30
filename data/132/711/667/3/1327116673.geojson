@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.60333,14.11333,-15.56333,14.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427430902419: \"fe57ec02-b29d-47ca-a5a8-eea2cd75a295\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252130
+        "gn:id":2252130,
+        "ovtr:id":"fe57ec02-b29d-47ca-a5a8-eea2cd75a295"
     },
     "wof:country":"SN",
     "wof:geomhash":"d094ef5e878fd67d1b91dc7ed7af41f0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327116673,
-    "wof:lastmodified":1566648044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dougoubene",
     "wof:parent_id":1108691481,
     "wof:placetype":"locality",

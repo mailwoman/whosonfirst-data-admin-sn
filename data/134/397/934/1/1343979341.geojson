@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.6999,15.0974,-16.6599,15.1374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928577478832: \"127e1fb9-0866-488a-a848-fd56f3a1503d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248407
+        "gn:id":2248407,
+        "ovtr:id":"127e1fb9-0866-488a-a848-fd56f3a1503d"
     },
     "wof:country":"SN",
     "wof:geomhash":"b4bc1bb5bea137c8f41cf002d3005086",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343979341,
-    "wof:lastmodified":1566648065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mekhe Village",
     "wof:parent_id":1108691499,
     "wof:placetype":"locality",

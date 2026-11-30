@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.71451,13.89106,-12.67451,13.93106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726353606893: \"dbc1b694-520b-4428-a428-2b079c8c5ea7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252576
+        "gn:id":2252576,
+        "ovtr:id":"dbc1b694-520b-4428-a428-2b079c8c5ea7"
     },
     "wof:country":"SN",
     "wof:geomhash":"837b85ef6b20d09abf036692cecd8d9d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360084187,
-    "wof:lastmodified":1566648747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dielani",
     "wof:parent_id":1108691485,
     "wof:placetype":"locality",

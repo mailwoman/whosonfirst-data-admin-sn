@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.57528,12.62667,-15.53528,12.66667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728942843978: \"8bdc75fa-2ec4-4cd8-b024-850b84015f0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2593126
+        "gn:id":2593126,
+        "ovtr:id":"8bdc75fa-2ec4-4cd8-b024-850b84015f0f"
     },
     "wof:country":"SN",
     "wof:geomhash":"175959c23efa434bfea6cab84fa62e96",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243239421,
-    "wof:lastmodified":1566648892,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanbananding",
     "wof:parent_id":1108691459,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.56,13.57861,-16.52,13.61861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440444410705: \"0530a060-5bff-4e13-bbb7-5c6b15bf2d5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252224
+        "gn:id":2252224,
+        "ovtr:id":"0530a060-5bff-4e13-bbb7-5c6b15bf2d5c"
     },
     "wof:country":"SN",
     "wof:geomhash":"69bbccfa99acf6ad470c31b6f8a4e6a3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1292995167,
-    "wof:lastmodified":1566648276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Djinak",
     "wof:parent_id":421187969,
     "wof:placetype":"locality",

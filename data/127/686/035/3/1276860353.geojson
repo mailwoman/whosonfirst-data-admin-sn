@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.08667,13.79667,-16.04667,13.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113043204392: \"96452f2d-4172-4aaa-9f70-0e35540c3922\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250242
+        "gn:id":2250242,
+        "ovtr:id":"96452f2d-4172-4aaa-9f70-0e35540c3922"
     },
     "wof:country":"SN",
     "wof:geomhash":"2474ea50e5181487094da0c53823bd54",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276860353,
-    "wof:lastmodified":1566648321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Maniabe",
     "wof:parent_id":1108691475,
     "wof:placetype":"locality",

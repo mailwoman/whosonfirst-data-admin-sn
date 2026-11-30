@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.87432,13.93328,-12.83432,13.97328",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441186580180: \"acef623f-c9b1-484a-812c-2a93747ce79f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254240
+        "gn:id":2254240,
+        "ovtr:id":"acef623f-c9b1-484a-812c-2a93747ce79f"
     },
     "wof:country":"SN",
     "wof:geomhash":"943feef1ccb31104c07fa69d1952fa00",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326929619,
-    "wof:lastmodified":1566647958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bani Tapirde",
     "wof:parent_id":1108691485,
     "wof:placetype":"locality",

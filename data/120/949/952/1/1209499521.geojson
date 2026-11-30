@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.30333,13.61333,-16.26333,13.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104043587311: \"891ffb6e-9d81-485f-994f-bdac97158658\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250149
+        "gn:id":2250149,
+        "ovtr:id":"891ffb6e-9d81-485f-994f-bdac97158658"
     },
     "wof:country":"SN",
     "wof:geomhash":"19b1fa04db26e7196898a128ce18492a",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209499521,
-    "wof:lastmodified":1566648486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Momar Sona",
     "wof:parent_id":85632365,
     "wof:placetype":"locality",

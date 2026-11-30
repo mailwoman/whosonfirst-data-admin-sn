@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.24345,15.4592,-13.20345,15.4992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223852683233: \"4d4719e6-53fb-46f7-9028-5d14782bccbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6644084
+        "gn:id":6644084,
+        "ovtr:id":"4d4719e6-53fb-46f7-9028-5d14782bccbd"
     },
     "wof:country":"SN",
     "wof:geomhash":"7c3794bbea9dcc09f1c19d80748ff403",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343634627,
-    "wof:lastmodified":1566648066,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lewe Nguenar",
     "wof:parent_id":890424907,
     "wof:placetype":"locality",

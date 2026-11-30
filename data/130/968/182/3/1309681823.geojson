@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.40333,14.24667,-15.36333,14.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724725258462: \"c7ef09b6-dea0-41f5-9354-864d42f6d173\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252710
+        "gn:id":2252710,
+        "ovtr:id":"c7ef09b6-dea0-41f5-9354-864d42f6d173"
     },
     "wof:country":"SN",
     "wof:geomhash":"091345c61309e48579fa6c67d9f03d0e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309681823,
-    "wof:lastmodified":1566648802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diankekow",
     "wof:parent_id":1108691489,
     "wof:placetype":"locality",

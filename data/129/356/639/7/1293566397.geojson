@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.135,12.63889,-16.095,12.67889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733406746651: \"58387037-3ea6-46e3-92dd-a28274ea7029\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251843
+        "gn:id":2251843,
+        "ovtr:id":"58387037-3ea6-46e3-92dd-a28274ea7029"
     },
     "wof:country":"SN",
     "wof:geomhash":"02a15bcb7b3986f0d49903ace9a8ab80",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293566397,
-    "wof:lastmodified":1566648259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Finntiok",
     "wof:parent_id":421203235,
     "wof:placetype":"locality",

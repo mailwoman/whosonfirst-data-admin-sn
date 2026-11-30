@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.90333,12.81333,-14.86333,12.85333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073813097741: \"a90e2aa7-cf30-4c51-800e-61486cbd49b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252122
+        "gn:id":2252122,
+        "ovtr:id":"a90e2aa7-cf30-4c51-800e-61486cbd49b4"
     },
     "wof:country":"SN",
     "wof:geomhash":"8433d9ca646d50c9cbaeec67a813e249",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225932321,
-    "wof:lastmodified":1566649062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doulayel",
     "wof:parent_id":1108691461,
     "wof:placetype":"locality",

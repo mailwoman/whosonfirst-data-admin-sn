@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.42,14.13,-16.38,14.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599371631002: \"e4bc1ee8-350e-4047-bc4c-c86c109022b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251334
+        "gn:id":2251334,
+        "ovtr:id":"e4bc1ee8-350e-4047-bc4c-c86c109022b1"
     },
     "wof:country":"SN",
     "wof:geomhash":"96c0f4f85565c1b4b283b283b1edd0f5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209809867,
-    "wof:lastmodified":1566648529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guague Bokar",
     "wof:parent_id":421187935,
     "wof:placetype":"locality",

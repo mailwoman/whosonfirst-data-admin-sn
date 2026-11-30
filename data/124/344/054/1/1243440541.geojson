@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.62,14.69667,-14.58,14.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8569348420095: \"0874e038-0e96-461b-8733-445c8a0de583\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249139
+        "gn:id":2249139,
+        "ovtr:id":"0874e038-0e96-461b-8733-445c8a0de583"
     },
     "wof:country":"SN",
     "wof:geomhash":"7d060c5e47803c39b2d068d330e6c6e8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243440541,
-    "wof:lastmodified":1566648959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loumbi Abobe",
     "wof:parent_id":1108691507,
     "wof:placetype":"locality",

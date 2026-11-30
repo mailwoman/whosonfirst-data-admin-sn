@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.32,13.68,-16.28,13.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278717738514: \"983a5ac2-a13e-4a2d-a0ef-c33455f31a3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254329
+        "gn:id":2254329,
+        "ovtr:id":"983a5ac2-a13e-4a2d-a0ef-c33455f31a3b"
     },
     "wof:country":"SN",
     "wof:geomhash":"86001c45233b8719bf44d744cfd89ff0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343942257,
-    "wof:lastmodified":1566648139,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bambadala Tiako",
     "wof:parent_id":421187969,
     "wof:placetype":"locality",

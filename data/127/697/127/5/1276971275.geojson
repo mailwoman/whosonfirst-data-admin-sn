@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.90333,14.94667,-16.86333,14.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548677303315: \"62a759a3-2659-4789-b1de-da5964fa1f2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2254181
+        "gn:id":2254181,
+        "ovtr:id":"62a759a3-2659-4789-b1de-da5964fa1f2c"
     },
     "wof:country":"SN",
     "wof:geomhash":"2c43d09eec33dc8ae99055271850a43a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276971275,
-    "wof:lastmodified":1566648403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baraglou",
     "wof:parent_id":1108691499,
     "wof:placetype":"locality",

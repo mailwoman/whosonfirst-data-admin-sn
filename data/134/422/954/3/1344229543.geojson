@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.17,14.08,-15.13,14.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396413185377: \"b48634d3-5594-4fe0-b42d-20dc62cc34be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249948
+        "gn:id":2249948,
+        "ovtr:id":"b48634d3-5594-4fe0-b42d-20dc62cc34be"
     },
     "wof:country":"SN",
     "wof:geomhash":"237b2095a6e4dc4b006cbbbb728502be",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344229543,
-    "wof:lastmodified":1566648072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Yoro Barou",
     "wof:parent_id":1108691489,
     "wof:placetype":"locality",

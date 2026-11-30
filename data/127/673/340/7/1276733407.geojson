@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.88394,16.07016,-13.84394,16.11016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466813008027: \"1549bc4b-08e6-4a41-a695-d45c8b404eea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244266
+        "gn:id":2244266,
+        "ovtr:id":"1549bc4b-08e6-4a41-a695-d45c8b404eea"
     },
     "wof:country":"SN",
     "wof:geomhash":"779939e1049713105b3197d07610cf55",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276733407,
-    "wof:lastmodified":1566648338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toufnde Gande",
     "wof:parent_id":1108691515,
     "wof:placetype":"locality",

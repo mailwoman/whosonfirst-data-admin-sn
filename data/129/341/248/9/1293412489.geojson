@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.78672,14.20967,-12.74672,14.24967",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282044161393: \"ea5915e6-8152-4caf-9896-faaaf323e8ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249048
+        "gn:id":2249048,
+        "ovtr:id":"ea5915e6-8152-4caf-9896-faaaf323e8ec"
     },
     "wof:country":"SN",
     "wof:geomhash":"ba42012c7c815f51e0dc95a000914159",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293412489,
-    "wof:lastmodified":1566648222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madina Amadi Sedi",
     "wof:parent_id":1108691485,
     "wof:placetype":"locality",

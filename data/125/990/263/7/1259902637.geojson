@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.96073,14.02905,-12.92073,14.06905",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203831812408: \"669cf190-341f-43f8-9169-d7127c52939e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6647948
+        "gn:id":6647948,
+        "ovtr:id":"669cf190-341f-43f8-9169-d7127c52939e"
     },
     "wof:country":"SN",
     "wof:geomhash":"60181f9ffbd23b553a02e2a213cffb4f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259902637,
-    "wof:lastmodified":1566648989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sintiou Bocar Samb",
     "wof:parent_id":1108691485,
     "wof:placetype":"locality",

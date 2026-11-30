@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.75333,13.33,-14.71333,13.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8135111864910: \"c666fdeb-32ce-4240-9380-99256729de4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244754
+        "gn:id":2244754,
+        "ovtr:id":"c666fdeb-32ce-4240-9380-99256729de4f"
     },
     "wof:country":"SN",
     "wof:geomhash":"1a3b2d0888f202adfcd09397bdd27fc4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242852607,
-    "wof:lastmodified":1566648934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tialene",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

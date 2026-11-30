@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.80333,13.76333,-13.76333,13.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057234826000: \"05156356-3def-4461-9e30-8eb553d66139\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244314
+        "gn:id":2244314,
+        "ovtr:id":"05156356-3def-4461-9e30-8eb553d66139"
     },
     "wof:country":"SN",
     "wof:geomhash":"fdb5ceb915af11e642abade087c16f2f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243195157,
-    "wof:lastmodified":1566648956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Touba Fali",
     "wof:parent_id":421191947,
     "wof:placetype":"locality",

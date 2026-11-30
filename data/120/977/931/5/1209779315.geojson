@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.3595,12.3892,-12.3195,12.4292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809063496986: \"a32002e1-e8d0-40c6-917a-3ffd4b42e180\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244707
+        "gn:id":2244707,
+        "ovtr:id":"a32002e1-e8d0-40c6-917a-3ffd4b42e180"
     },
     "wof:country":"SN",
     "wof:geomhash":"fedc31f5ef1c31a703905e54bbc9d279",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209779315,
-    "wof:lastmodified":1566648466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiangue",
     "wof:parent_id":1108691463,
     "wof:placetype":"locality",

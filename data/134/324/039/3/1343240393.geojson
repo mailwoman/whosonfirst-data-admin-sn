@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.80333,13.43,-13.76333,13.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806312208408: \"ff925a00-a9f9-465d-b9cf-e5c3d7113d72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244853
+        "gn:id":2244853,
+        "ovtr:id":"ff925a00-a9f9-465d-b9cf-e5c3d7113d72"
     },
     "wof:country":"SN",
     "wof:geomhash":"c35407e190922aaca05bfe728f66dd44",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343240393,
-    "wof:lastmodified":1566648105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teminto Modi",
     "wof:parent_id":1108691471,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.85333,13.83,-15.81333,13.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643215154594: \"1314f5cf-9f3f-42c1-a5e1-af03a6d86356\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250370
+        "gn:id":2250370,
+        "ovtr:id":"1314f5cf-9f3f-42c1-a5e1-af03a6d86356"
     },
     "wof:country":"SN",
     "wof:geomhash":"f0c6fa5ebc907b24685a405fba72330e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225834103,
-    "wof:lastmodified":1566649200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Gamon",
     "wof:parent_id":1108691475,
     "wof:placetype":"locality",

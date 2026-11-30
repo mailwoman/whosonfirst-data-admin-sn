@@ -27,6 +27,12 @@
     "lbl:bbox":"-13.82,13.31333,-13.78,13.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211654066484: \"187a4871-156a-43f4-a460-8f198605388e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244980
+        "gn:id":2244980,
+        "ovtr:id":"187a4871-156a-43f4-a460-8f198605388e"
     },
     "wof:country":"SN",
     "wof:geomhash":"9eb0e2d25a5ed08b9d5373ab402c0640",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242954139,
-    "wof:lastmodified":1566648873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamindala",
     "wof:parent_id":1108691471,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.37,13.11333,-14.33,13.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268791133857: \"c53b9559-e9b7-4ae2-9749-4a615b815842\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245785
+        "gn:id":2245785,
+        "ovtr:id":"c53b9559-e9b7-4ae2-9749-4a615b815842"
     },
     "wof:country":"SN",
     "wof:geomhash":"ed7c2e60ffec2f33d20ab87cc74f0b06",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276204413,
-    "wof:lastmodified":1566648341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sare Tening Mbalo",
     "wof:parent_id":1108691473,
     "wof:placetype":"locality",

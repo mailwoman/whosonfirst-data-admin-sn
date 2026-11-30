@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.93667,14.53,-16.89667,14.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113788395841: \"0126b681-374a-48fb-b1c5-61cc2d9f2a0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250216
+        "gn:id":2250216,
+        "ovtr:id":"0126b681-374a-48fb-b1c5-61cc2d9f2a0e"
     },
     "wof:country":"SN",
     "wof:geomhash":"26cd9e412da5d26e05c913172f493bc6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276357711,
-    "wof:lastmodified":1566648350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Massouko",
     "wof:parent_id":421185475,
     "wof:placetype":"locality",

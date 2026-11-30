@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.75333,14.18,-15.71333,14.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8794374965339: \"96f5fa55-430a-42f2-998f-fb9373e18bd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252322
+        "gn:id":2252322,
+        "ovtr:id":"96f5fa55-430a-42f2-998f-fb9373e18bd2"
     },
     "wof:country":"SN",
     "wof:geomhash":"a868f80cd52c1718dcb6f086f9166cf6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326602433,
-    "wof:lastmodified":1566647952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dioundia",
     "wof:parent_id":1108691477,
     "wof:placetype":"locality",

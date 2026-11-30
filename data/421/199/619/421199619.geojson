@@ -10,10 +10,21 @@
     "geom:latitude":14.722477,
     "geom:longitude":-17.461256,
     "iso:country":"SN",
-    "lbl:latitude":14.713018,
-    "lbl:longitude":-17.454726,
+    "lbl:latitude":14.6937,
+    "lbl:longitude":-17.44406,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2253354: \"geonameid=2253354 name=Dakar feature=P.PPLC country=SN admin1=01 latitude=14.6937 longitude=-17.44406 population=2646503\"",
+            "property":"lbl:latitude",
+            "url":"https://www.geonames.org/2253354"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db ancestors (id=421199619, ancestor_id=85676997): \"421199619 | 85676997 | region\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_approximate":1,
     "mz:is_current":1,
@@ -622,14 +633,15 @@
     "src:geom_alt":[
         "quattroshapes"
     ],
+    "src:lbl_centroid":"geonames",
     "src:population":"quattroshapes",
     "wd:latitude":14.731944,
     "wd:longitude":-17.457222,
     "wd:wordcount":3057,
     "wof:belongsto":[
-        102191573,
         85632365,
-        85676997
+        85676997,
+        102191573
     ],
     "wof:breaches":[],
     "wof:capital_of":[
@@ -659,10 +671,10 @@
         }
     ],
     "wof:id":421199619,
-    "wof:lastmodified":1690865886,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Dakar",
-    "wof:parent_id":-1,
+    "wof:parent_id":85676997,
     "wof:placetype":"locality",
     "wof:placetype_alt":[
         "county"

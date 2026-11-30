@@ -26,6 +26,12 @@
     "lbl:bbox":"-11.89748,13.40869,-11.85748,13.44869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209961422252: \"7f85c2d9-5a19-4925-b03d-5cf9ce8068ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252968
+        "gn:id":2252968,
+        "ovtr:id":"7f85c2d9-5a19-4925-b03d-5cf9ce8068ec"
     },
     "wof:country":"SN",
     "wof:geomhash":"cdf664c09b8421ae9466e95a11d2bce5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260283217,
-    "wof:lastmodified":1566648625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diabougou",
     "wof:parent_id":1108691497,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.22,14.74667,-16.18,14.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765561246394: \"d6a72882-f0e1-424a-908a-04e39b8a3165\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2246835
+        "gn:id":2246835,
+        "ovtr:id":"d6a72882-f0e1-424a-908a-04e39b8a3165"
     },
     "wof:country":"SN",
     "wof:geomhash":"8cdcfb5b0489fb939526f7c43b8b46d6",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209526937,
-    "wof:lastmodified":1566648461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pal Sek",
     "wof:parent_id":85632365,
     "wof:placetype":"locality",

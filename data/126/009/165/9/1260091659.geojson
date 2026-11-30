@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.02,14.71333,-15.98,14.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895051700597: \"c7c071f6-09f4-4a4e-a74a-1d9a2bfb9953\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2253168
+        "gn:id":2253168,
+        "ovtr:id":"c7c071f6-09f4-4a4e-a74a-1d9a2bfb9953"
     },
     "wof:country":"SN",
     "wof:geomhash":"b41b79918eca7616c23a723834a8ac37",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260091659,
-    "wof:lastmodified":1566648601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Darou Naim",
     "wof:parent_id":421176669,
     "wof:placetype":"locality",

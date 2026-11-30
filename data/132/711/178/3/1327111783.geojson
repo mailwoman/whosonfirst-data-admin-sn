@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.54111,12.45111,-16.50111,12.49111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8126002014747: \"6b10f8fb-91ff-447d-b3f9-a69410355b23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250750
+        "gn:id":2250750,
+        "ovtr:id":"6b10f8fb-91ff-447d-b3f9-a69410355b23"
     },
     "wof:country":"SN",
     "wof:geomhash":"26653f67d310a9c35a8a54337c661f49",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327111783,
-    "wof:lastmodified":1566648047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karounat",
     "wof:parent_id":421187971,
     "wof:placetype":"locality",

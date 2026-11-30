@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.46444,12.66833,-16.42444,12.70833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017035858031: \"076bcc84-9e88-4351-bc0b-c859e22b61f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248843
+        "gn:id":2248843,
+        "ovtr:id":"076bcc84-9e88-4351-bc0b-c859e22b61f0"
     },
     "wof:country":"SN",
     "wof:geomhash":"b6e08c97a4bb27d9b85731c046543298",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293576467,
-    "wof:lastmodified":1566648252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangagoulak",
     "wof:parent_id":421203235,
     "wof:placetype":"locality",

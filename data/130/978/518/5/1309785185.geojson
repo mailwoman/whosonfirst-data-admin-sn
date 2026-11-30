@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.28667,15.51333,-16.24667,15.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493344397055: \"fc684656-8558-469b-b64d-b91059f2ccbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250429
+        "gn:id":2250429,
+        "ovtr:id":"fc684656-8558-469b-b64d-b91059f2ccbd"
     },
     "wof:country":"SN",
     "wof:geomhash":"7b4dff4c2409eb3ff69aa06b9cca62bd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309785185,
-    "wof:lastmodified":1566648794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Demba",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

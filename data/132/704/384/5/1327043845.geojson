@@ -26,6 +26,12 @@
     "lbl:bbox":"-17.28591,14.75368,-17.24591,14.79368",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330669495434: \"0ecc9219-5002-40eb-9361-99f0506f1271\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2595687
+        "gn:id":2595687,
+        "ovtr:id":"0ecc9219-5002-40eb-9361-99f0506f1271"
     },
     "wof:country":"SN",
     "wof:geomhash":"5429128f3348e4519f4309f4a589728b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327043845,
-    "wof:lastmodified":1566647998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Medina Tioub",
     "wof:parent_id":421187963,
     "wof:placetype":"locality",

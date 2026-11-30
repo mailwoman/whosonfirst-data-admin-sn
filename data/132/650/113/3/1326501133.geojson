@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.1585,16.27431,-14.1185,16.31431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8511092717670: \"b22f8a18-95dc-4164-89fe-7d9b424c1395\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249020
+        "gn:id":2249020,
+        "ovtr:id":"b22f8a18-95dc-4164-89fe-7d9b424c1395"
     },
     "wof:country":"SN",
     "wof:geomhash":"7021949a92d6b2a8573bd2434c4b6312",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326501133,
-    "wof:lastmodified":1566647966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madina Ndiatebe",
     "wof:parent_id":1108691515,
     "wof:placetype":"locality",

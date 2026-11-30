@@ -26,6 +26,12 @@
     "lbl:bbox":"-14.76668,16.50029,-14.72668,16.54029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415003486592: \"f561fa3e-0e6f-42b2-a59b-158c1a78ccbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248224
+        "gn:id":2248224,
+        "ovtr:id":"f561fa3e-0e6f-42b2-a59b-158c1a78ccbe"
     },
     "wof:country":"SN",
     "wof:geomhash":"9e9d3784fa412b0d64c851f0a3077e5e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243425209,
-    "wof:lastmodified":1566648950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mourkadie",
     "wof:parent_id":1108691515,
     "wof:placetype":"locality",

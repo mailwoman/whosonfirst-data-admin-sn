@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.2156,14.9835,-16.1756,15.0235",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8303100666596: \"0ef2f20e-5842-4d17-80e9-130926dd12a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250243
+        "gn:id":2250243,
+        "ovtr:id":"0ef2f20e-5842-4d17-80e9-130926dd12a0"
     },
     "wof:country":"SN",
     "wof:geomhash":"10f1ad7ffe2a5fc5b2e473fb4e9e8d47",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1210013517,
-    "wof:lastmodified":1566648549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Mandoumbe",
     "wof:parent_id":1108691499,
     "wof:placetype":"locality",

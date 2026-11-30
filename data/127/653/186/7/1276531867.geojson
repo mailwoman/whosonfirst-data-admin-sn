@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.00333,13.84667,-15.96333,13.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779164319527: \"0e7b28db-8872-4500-9c4c-8561113ea006\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247234
+        "gn:id":2247234,
+        "ovtr:id":"0e7b28db-8872-4500-9c4c-8561113ea006"
     },
     "wof:country":"SN",
     "wof:geomhash":"8e46544e910cd0a49fc2f22f7fa83b34",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276531867,
-    "wof:lastmodified":1566648420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niapa Balla",
     "wof:parent_id":1108691475,
     "wof:placetype":"locality",

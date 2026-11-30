@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.28444,15.74083,-16.24444,15.78083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670269720296: \"9f0e8c3a-76a4-4259-ade4-f257c681bb44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2596044
+        "gn:id":2596044,
+        "ovtr:id":"9f0e8c3a-76a4-4259-ade4-f257c681bb44"
     },
     "wof:country":"SN",
     "wof:geomhash":"4de859cf82e8276884b0262cd62826fb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209895633,
-    "wof:lastmodified":1566648532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mboubene Mbatar",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

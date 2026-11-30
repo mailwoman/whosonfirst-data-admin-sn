@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.40333,14.64667,-16.36333,14.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029293789731: \"44dc2712-7380-428b-a0f8-5c9750303815\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250053
+        "gn:id":2250053,
+        "ovtr:id":"44dc2712-7380-428b-a0f8-5c9750303815"
     },
     "wof:country":"SN",
     "wof:geomhash":"b300cf3652bc6f540af046595f0c9792",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310007921,
-    "wof:lastmodified":1566648668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Saer Gom",
     "wof:parent_id":1108691495,
     "wof:placetype":"locality",

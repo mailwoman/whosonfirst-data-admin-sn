@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.38667,14.49667,-16.34667,14.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8715973406709: \"8854c537-8104-4662-b08f-62d086fc3fec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247534
+        "gn:id":2247534,
+        "ovtr:id":"8854c537-8104-4662-b08f-62d086fc3fec"
     },
     "wof:country":"SN",
     "wof:geomhash":"6f8f8186d6ae8468324136c1b61feac2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259372703,
-    "wof:lastmodified":1566648982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngalagna Diaraf",
     "wof:parent_id":421187935,
     "wof:placetype":"locality",

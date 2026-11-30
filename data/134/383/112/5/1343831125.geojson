@@ -26,6 +26,12 @@
     "lbl:bbox":"-13.57,15.84667,-13.53,15.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8034262812064: \"ce8347aa-bbcb-41e0-a247-bb56bf8fce5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2251469
+        "gn:id":2251469,
+        "ovtr:id":"ce8347aa-bbcb-41e0-a247-bb56bf8fce5f"
     },
     "wof:country":"SN",
     "wof:geomhash":"377855cca2ac69c62f57d56752896616",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343831125,
-    "wof:lastmodified":1566648100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goundoude Diobe",
     "wof:parent_id":890424907,
     "wof:placetype":"locality",

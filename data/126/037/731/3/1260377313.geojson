@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.2996,15.6922,-16.2596,15.7322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216913889222: \"2e94b9fa-8033-48eb-9df0-bc41184e14b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2247354
+        "gn:id":2247354,
+        "ovtr:id":"2e94b9fa-8033-48eb-9df0-bc41184e14b6"
     },
     "wof:country":"SN",
     "wof:geomhash":"2371ede4fbae5a31776f9f502e304132",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260377313,
-    "wof:lastmodified":1566648609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ngueune Sar",
     "wof:parent_id":1108691513,
     "wof:placetype":"locality",

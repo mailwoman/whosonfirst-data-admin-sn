@@ -27,6 +27,12 @@
     "lbl:bbox":"-16.33667,14.91333,-16.29667,14.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845497374332: \"1f9b7597-eb48-4422-97bd-f0b0dcc3a8b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2248255
+        "gn:id":2248255,
+        "ovtr:id":"1f9b7597-eb48-4422-97bd-f0b0dcc3a8b3"
     },
     "wof:country":"SN",
     "wof:geomhash":"0b7de2c3cb09d74a98f1371769ff714f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343370559,
-    "wof:lastmodified":1566648061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mosladji I",
     "wof:parent_id":1108691493,
     "wof:placetype":"locality",

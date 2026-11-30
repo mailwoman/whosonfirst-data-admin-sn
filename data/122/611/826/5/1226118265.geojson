@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.96,12.65139,-15.92,12.69139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635677964347: \"ac9264d9-8ea1-449a-ba65-3b7bc70b73e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2245603
+        "gn:id":2245603,
+        "ovtr:id":"ac9264d9-8ea1-449a-ba65-3b7bc70b73e8"
     },
     "wof:country":"SN",
     "wof:geomhash":"bf60ef1b132c5175afdd441fc0d554e0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226118265,
-    "wof:lastmodified":1566649094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sibikouroto",
     "wof:parent_id":1108691459,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-12.67606,14.62364,-12.63606,14.66364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724626848272: \"8528174c-3758-4500-b3f6-5f9b5de86892\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2244247
+        "gn:id":2244247,
+        "ovtr:id":"8528174c-3758-4500-b3f6-5f9b5de86892"
     },
     "wof:country":"SN",
     "wof:geomhash":"94eae440fcd2c8c58cc3e052dbca6dcd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310428371,
-    "wof:lastmodified":1566648685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toulekedi",
     "wof:parent_id":1108691485,
     "wof:placetype":"locality",

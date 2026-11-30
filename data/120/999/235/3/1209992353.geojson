@@ -26,6 +26,12 @@
     "lbl:bbox":"-15.70417,12.54972,-15.66417,12.58972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770060168466: \"b4578084-c525-4d55-ab22-cb51fee6b0fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2252615
+        "gn:id":2252615,
+        "ovtr:id":"b4578084-c525-4d55-ab22-cb51fee6b0fe"
     },
     "wof:country":"SN",
     "wof:geomhash":"cc00bc5bd7b363a9ef2399367d18afd2",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209992353,
-    "wof:lastmodified":1566648462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diattakounda",
     "wof:parent_id":1108691457,
     "wof:placetype":"locality",

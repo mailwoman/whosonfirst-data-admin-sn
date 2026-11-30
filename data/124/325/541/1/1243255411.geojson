@@ -26,6 +26,12 @@
     "lbl:bbox":"-17.0733,14.91852,-17.0333,14.95852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604258175337: \"2eab9791-1cef-4f78-b02f-f4d08a19559a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2250189
+        "gn:id":2250189,
+        "ovtr:id":"2eab9791-1cef-4f78-b02f-f4d08a19559a"
     },
     "wof:country":"SN",
     "wof:geomhash":"818e419d553a8ffef621ff7d08ab9532",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243255411,
-    "wof:lastmodified":1566648902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Mbir Ndaw",
     "wof:parent_id":1108691499,
     "wof:placetype":"locality",

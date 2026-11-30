@@ -26,6 +26,12 @@
     "lbl:bbox":"-16.32,14.26333,-16.28,14.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711109618149: \"fbee826f-84f1-49aa-a46f-03ff65b7f959\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2249954
+        "gn:id":2249954,
+        "ovtr:id":"fbee826f-84f1-49aa-a46f-03ff65b7f959"
     },
     "wof:country":"SN",
     "wof:geomhash":"8bb82f70fd630f121fbdd7911486a94b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344046349,
-    "wof:lastmodified":1566648156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keur Toumba Daga",
     "wof:parent_id":421181825,
     "wof:placetype":"locality",
